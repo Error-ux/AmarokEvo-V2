@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_filter_videos"
+        android:icon="@drawable/ic_movie"
+        android:title="Videos Only"
+        app:iconTint="@color/midnight_secondary"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_toggle_expand"
+        android:icon="@drawable/alt_route_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+        android:title="Expand / Collapse All"
+        app:iconTint="@color/midnight_on_surface"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_batch_mode"
+        android:icon="@drawable/ic_check_box"
+        android:title="Select Multiple"
+        app:iconTint="@color/midnight_on_surface"
+        app:showAsAction="ifRoom" />
+
+    <item
+        android:id="@+id/action_refresh"
+        android:icon="@drawable/autorenew_black_24dp"
+        android:title="Refresh"
+        app:iconTint="@color/midnight_on_surface"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_open_external"
+        android:icon="@drawable/ic_open"
+        android:title="Open in File Manager"
+        app:iconTint="@color/midnight_secondary"
+        app:showAsAction="ifRoom" />
+
+</menu>

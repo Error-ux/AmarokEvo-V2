@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/item_sel_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardBackgroundColor="@color/midnight_surface_container"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/midnight_primary"
+    app:strokeWidth="0dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="12dp">
+
+        <FrameLayout
+            android:id="@+id/item_sel_icon_bg"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/bg_soft_square"
+            android:backgroundTint="@color/midnight_secondary_container">
+
+            <ImageView
+                android:id="@+id/item_sel_icon"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_folder"
+                app:tint="@color/midnight_on_secondary_container" />
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="8dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/item_sel_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                android:textColor="@color/midnight_on_surface"
+                tools:text="Private Scans" />
+
+            <TextView
+                android:id="@+id/item_sel_meta"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:ellipsize="start"
+                android:fontFeatureSettings="tnum"
+                android:singleLine="true"
+                android:textAppearance="@style/TextAppearance.Amarok.Mono"
+                android:textColor="@color/midnight_on_surface_variant"
+                tools:text="/Documents/PrivateScans · 48 items" />
+        </LinearLayout>
+
+        <ImageButton
+            android:id="@+id/item_sel_btn_check"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Select folder"
+            android:padding="12dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_check_circle"
+            app:tint="@color/midnight_outline" />
+
+        <ImageView
+            android:id="@+id/item_sel_iv_chevron"
+            android:layout_width="20dp"
+            android:layout_height="20dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/midnight_on_surface_variant" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

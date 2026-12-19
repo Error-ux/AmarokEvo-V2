@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Checked: No border needed when filled -->
+    <item android:state_checked="true" android:color="@android:color/transparent" />
+    <!-- Disabled -->
+    <item android:state_enabled="false" android:color="@color/midnight_outline_variant" />
+    <!-- Unchecked: Subtle outline border -->
+    <item android:color="@color/midnight_outline" />
+</selector>

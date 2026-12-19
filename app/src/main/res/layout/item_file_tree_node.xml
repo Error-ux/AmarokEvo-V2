@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/node_card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="6dp"
+    android:layout_marginVertical="4dp"
+    app:cardBackgroundColor="@color/midnight_surface_container"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/midnight_outline_variant"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:id="@+id/node_ll_container"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="?android:attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="10dp"
+        android:paddingVertical="8dp">
+
+        <View
+            android:id="@+id/node_view_indent"
+            android:layout_width="0dp"
+            android:layout_height="1dp" />
+
+        <com.google.android.material.checkbox.MaterialCheckBox
+            android:id="@+id/node_cb_select"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="4dp"
+            android:minWidth="0dp"
+            android:minHeight="0dp"
+            android:visibility="gone"
+            app:buttonTint="@color/midnight_primary" />
+
+        <ImageView
+            android:id="@+id/node_iv_chevron"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="Expand or collapse folder"
+            android:padding="10dp"
+            android:scaleType="centerInside"
+            android:src="@drawable/ic_chevron_right"
+            app:tint="@color/midnight_on_surface_variant" />
+
+        <FrameLayout
+            android:id="@+id/node_fl_icon_container"
+            android:layout_width="38dp"
+            android:layout_height="38dp"
+            android:background="@drawable/bg_soft_square"
+            android:backgroundTint="@color/midnight_primary_container"
+            android:clipToOutline="true">
+
+            <ImageView
+                android:id="@+id/node_iv_icon"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_gravity="center"
+                android:contentDescription="Item icon"
+                android:padding="8dp"
+                android:src="@drawable/ic_folder"
+                app:tint="@color/midnight_on_primary_container" />
+
+        </FrameLayout>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/node_tv_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:ellipsize="middle"
+                android:singleLine="true"
+                android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                android:textColor="@color/midnight_on_surface"
+                tools:text="vacation_summer_2024.mp4" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="2dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/node_tv_details"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/TextAppearance.Amarok.Mono"
+                    android:textColor="@color/midnight_on_surface_variant"
+                    android:textSize="11sp"
+                    tools:text="45.2 MB" />
+
+                <TextView
+                    android:id="@+id/node_tv_status_badge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="8dp"
+                    android:background="@drawable/bg_soft_square"
+                    android:backgroundTint="@color/midnight_secondary_container"
+                    android:paddingHorizontal="6dp"
+                    android:paddingVertical="1dp"
+                    android:textAppearance="@style/TextAppearance.Amarok.LabelSmall"
+                    android:textColor="@color/midnight_on_secondary_container"
+                    android:textSize="10sp"
+                    tools:text="LOCKED" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/node_btn_open"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="2dp"
+                android:contentDescription="Open in File Manager"
+                android:insetLeft="0dp"
+                android:insetTop="0dp"
+                android:insetRight="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                app:icon="@drawable/ic_open"
+                app:iconGravity="textStart"
+                app:iconSize="20dp"
+                app:iconTint="@color/midnight_primary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/node_btn_play"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="2dp"
+                android:contentDescription="Play media"
+                android:insetLeft="0dp"
+                android:insetTop="0dp"
+                android:insetRight="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                app:icon="@drawable/ic_play_circle"
+                app:iconGravity="textStart"
+                app:iconSize="22dp"
+                app:iconTint="@color/midnight_secondary" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/node_btn_visibility"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:contentDescription="Toggle item lock"
+                android:insetLeft="0dp"
+                android:insetTop="0dp"
+                android:insetRight="0dp"
+                android:insetBottom="0dp"
+                android:padding="0dp"
+                app:icon="@drawable/lock_black_24dp"
+                app:iconGravity="textStart"
+                app:iconSize="20dp"
+                app:iconTint="@color/midnight_on_surface_variant" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

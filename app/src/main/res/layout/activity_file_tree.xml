@@ -1,0 +1,298 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/midnight_background"
+    tools:context=".ui.FileTreeActivity">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/tree_appbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/midnight_background"
+        android:fitsSystemWindows="true">
+
+        <com.google.android.material.appbar.MaterialToolbar
+            android:id="@+id/tree_toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:menu="@menu/menu_file_tree"
+            app:navigationIcon="@drawable/ic_back"
+            app:navigationIconTint="@color/midnight_on_surface"
+            app:subtitleTextColor="@color/midnight_on_surface_variant"
+            app:title="Video &amp; File Tree"
+            app:titleTextAppearance="@style/TextAppearance.Amarok.TitleLarge"
+            app:titleTextColor="@color/midnight_on_surface" />
+
+        <!-- Search Pill -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/tree_search_card"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="10dp"
+            app:cardBackgroundColor="@color/midnight_surface_container_high"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="Search files"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/midnight_on_surface_variant" />
+
+                <EditText
+                    android:id="@+id/tree_et_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:background="@android:color/transparent"
+                    android:hint="Search files and videos..."
+                    android:imeOptions="actionSearch"
+                    android:singleLine="true"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
+                    android:textColor="@color/midnight_on_surface"
+                    android:textColorHint="@color/midnight_outline" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Filter Chips Bar -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="8dp"
+            android:scrollbars="none">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/tree_chip_group_filters"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:selectionRequired="true"
+                app:singleSelection="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/tree_chip_filter_all"
+                    style="@style/Widget.Amarok.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checked="true"
+                    android:text="All Files" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/tree_chip_filter_videos"
+                    style="@style/Widget.Amarok.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Videos" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/tree_chip_filter_images"
+                    style="@style/Widget.Amarok.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Images" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/tree_chip_filter_docs"
+                    style="@style/Widget.Amarok.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Documents" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/tree_chip_filter_zips"
+                    style="@style/Widget.Amarok.Chip.Filter"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Archives" />
+
+            </com.google.android.material.chip.ChipGroup>
+
+        </HorizontalScrollView>
+
+        <!-- Stats Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="16dp"
+            android:paddingBottom="10dp">
+
+            <TextView
+                android:id="@+id/tree_tv_stats"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Scanning directory..."
+                android:textAppearance="@style/TextAppearance.Amarok.Mono"
+                android:textColor="@color/midnight_on_surface_variant"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+            android:id="@+id/tree_swipe_refresh"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/tree_rv_list"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingHorizontal="8dp"
+                android:paddingVertical="6dp" />
+
+        </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+        <!-- Empty State -->
+        <LinearLayout
+            android:id="@+id/tree_ll_empty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="32dp"
+            android:visibility="gone">
+
+            <ImageView
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:contentDescription="No matching files"
+                android:src="@drawable/ic_movie"
+                app:tint="@color/midnight_outline" />
+
+            <TextView
+                android:id="@+id/tree_tv_empty_title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="No files found"
+                android:textAppearance="@style/TextAppearance.Amarok.TitleMedium"
+                android:textColor="@color/midnight_on_surface" />
+
+            <TextView
+                android:id="@+id/tree_tv_empty_desc"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:gravity="center"
+                android:text="This folder is empty or no video files match your filter."
+                android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                android:textColor="@color/midnight_on_surface_variant" />
+
+        </LinearLayout>
+
+        <!-- Loading indicator -->
+        <ProgressBar
+            android:id="@+id/tree_progress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/midnight_primary"
+            android:visibility="gone" />
+
+        <!-- Batch Action Bottom Bar -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/tree_batch_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:layout_margin="12dp"
+            android:visibility="gone"
+            app:cardBackgroundColor="@color/midnight_surface_container_high"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:strokeColor="@color/midnight_outline_variant"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp">
+
+                <TextView
+                    android:id="@+id/tree_tv_batch_count"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="0 selected"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/tree_btn_batch_select_all"
+                    style="@style/Widget.Material3.Button.TextButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:text="All"
+                    android:textColor="@color/midnight_primary" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/tree_btn_batch_hide"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="4dp"
+                    android:backgroundTint="@color/midnight_primary_container"
+                    android:text="Lock"
+                    android:textColor="@color/midnight_on_primary_container"
+                    app:icon="@drawable/lock_black_24dp"
+                    app:iconSize="16dp"
+                    app:iconTint="@color/midnight_on_primary_container" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/tree_btn_batch_unhide"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="4dp"
+                    android:backgroundTint="@color/midnight_secondary_container"
+                    android:text="Unlock"
+                    android:textColor="@color/midnight_on_secondary_container"
+                    app:icon="@drawable/visibility_off_24dp"
+                    app:iconSize="16dp"
+                    app:iconTint="@color/midnight_on_secondary_container" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/tree_btn_batch_close"
+                    style="@style/Widget.Material3.Button.IconButton"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginStart="4dp"
+                    android:contentDescription="Close batch mode"
+                    app:icon="@drawable/ic_close"
+                    app:iconTint="@color/midnight_on_surface_variant" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </FrameLayout>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

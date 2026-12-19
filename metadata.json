@@ -1,0 +1,6 @@
+{
+  "name": "Amarok",
+  "description": "Privacy utility for hiding files & apps, with built-in AppLock and mpvEx libmpv media player & viewers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

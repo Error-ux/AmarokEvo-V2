@@ -1,0 +1,208 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/panel_files"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="4dp">
+
+        <!-- Search Pill -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/files_search_card"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            app:cardBackgroundColor="@color/midnight_surface_container_high"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeWidth="0dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="Search folders"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/midnight_on_surface_variant" />
+
+                <EditText
+                    android:id="@+id/files_et_search"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginStart="10dp"
+                    android:background="@android:color/transparent"
+                    android:hint="Search protected folders..."
+                    android:imeOptions="actionSearch"
+                    android:singleLine="true"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
+                    android:textColor="@color/midnight_on_surface"
+                    android:textColorHint="@color/midnight_outline" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Batch Action Bar -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/hidefiles_btn_secure_all"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/midnight_primary_container"
+                android:text="Secure all"
+                android:textColor="@color/midnight_on_primary_container"
+                app:cornerRadius="22dp"
+                app:icon="@drawable/lock_black_24dp"
+                app:iconSize="18dp"
+                app:iconTint="@color/midnight_on_primary_container" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/hidefiles_btn_reveal_all"
+                style="@style/Widget.Material3.Button.TonalButton"
+                android:layout_width="0dp"
+                android:layout_height="44dp"
+                android:layout_marginHorizontal="3dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/midnight_secondary_container"
+                android:text="Reveal all"
+                android:textColor="@color/midnight_on_secondary_container"
+                app:cornerRadius="22dp"
+                app:icon="@drawable/ic_visibility"
+                app:iconSize="18dp"
+                app:iconTint="@color/midnight_on_secondary_container" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/hidefiles_btn_streams"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="wrap_content"
+                android:layout_height="44dp"
+                android:layout_marginStart="6dp"
+                android:text="Streams"
+                android:textColor="@color/midnight_primary"
+                app:cornerRadius="22dp"
+                app:icon="@drawable/ic_network_stream"
+                app:iconSize="18dp"
+                app:iconTint="@color/midnight_primary"
+                app:strokeColor="@color/midnight_outline_variant" />
+
+        </LinearLayout>
+
+        <!-- Summary Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingHorizontal="4dp">
+
+            <TextView
+                android:id="@+id/files_tv_header_count"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Protected folders (0)"
+                android:textAppearance="@style/TextAppearance.Amarok.LabelLarge"
+                android:textColor="@color/midnight_on_surface_variant" />
+
+            <TextView
+                android:id="@+id/files_tv_header_size"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 B"
+                android:textAppearance="@style/TextAppearance.Amarok.Mono"
+                android:textColor="@color/midnight_primary"
+                android:textSize="12sp" />
+
+        </LinearLayout>
+
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/hidefiles_rv_filelist"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:clipToPadding="false"
+                android:paddingBottom="96dp" />
+
+            <LinearLayout
+                android:id="@+id/files_empty_state"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="28dp"
+                android:visibility="gone">
+
+                <ImageView
+                    android:layout_width="56dp"
+                    android:layout_height="56dp"
+                    android:contentDescription="No protected folders"
+                    android:src="@drawable/ic_create_new_folder"
+                    app:tint="@color/midnight_outline" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:text="No protected folders yet"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleMedium"
+                    android:textColor="@color/midnight_on_surface" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:gravity="center"
+                    android:text="Tap Add folder below to pick directories from storage"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+            </LinearLayout>
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/hidefiles_fab_add"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="@string/add_hide_files"
+        android:text="@string/add_hide_files"
+        android:textAppearance="@style/TextAppearance.Amarok.LabelLarge"
+        android:textColor="@color/midnight_on_primary_container"
+        app:backgroundTint="@color/midnight_primary_container"
+        app:icon="@drawable/ic_create_new_folder"
+        app:iconTint="@color/midnight_on_primary_container" />
+
+</FrameLayout>

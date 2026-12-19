@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingVertical="3dp">
+
+    <TextView
+        android:id="@+id/calendar_tv_day_text"
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:gravity="center"
+        android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
+        android:textColor="@color/midnight_on_surface"
+        tools:text="22" />
+
+    <View
+        android:id="@+id/calendar_day_dot"
+        android:layout_width="5dp"
+        android:layout_height="5dp"
+        android:layout_marginTop="2dp"
+        android:background="@drawable/calendar_today_bg"
+        android:backgroundTint="@color/midnight_tertiary"
+        android:visibility="invisible" />
+
+</LinearLayout>

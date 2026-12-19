@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/midnight_surface_container_high"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- Header Icon + Title -->
+    <FrameLayout
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="12dp"
+        android:background="@drawable/bg_soft_square"
+        android:backgroundTint="@color/midnight_error_container">
+
+        <ImageView
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_delete_forever"
+            app:tint="@color/midnight_on_error_container" />
+    </FrameLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:text="@string/emergency_wipe"
+        android:textAppearance="@style/TextAppearance.Amarok.HeadlineMedium"
+        android:textColor="@color/midnight_on_surface" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="This immediately purges amarokEvo's vault folders, stealth schedules, and lock credentials."
+        android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
+        android:textColor="@color/midnight_on_surface_variant" />
+
+    <!-- Live Impact Summary Card -->
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="20dp"
+        app:cardBackgroundColor="@color/midnight_surface_container"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp"
+        app:strokeWidth="0dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Hidden apps"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+                <TextView
+                    android:id="@+id/wipe_tv_apps"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFeatureSettings="tnum"
+                    android:text="0 unlinked"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Vault folders"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+                <TextView
+                    android:id="@+id/wipe_tv_folders"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFeatureSettings="tnum"
+                    android:text="0 purged"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_error" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="PIN &amp; pattern"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+                <TextView
+                    android:id="@+id/wipe_tv_credentials"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Cleared"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <!-- Actions -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/wipe_btn_cancel"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/cancel"
+            app:backgroundTint="@color/midnight_secondary_container"
+            android:textColor="@color/midnight_on_secondary_container"
+            app:cornerRadius="24dp" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/wipe_btn_confirm"
+            style="@style/Widget.Material3.Button"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:enabled="false"
+            android:text="Wipe vault (5s)"
+            app:backgroundTint="@color/midnight_error_container"
+            android:textColor="@color/midnight_on_error_container"
+            app:cornerRadius="24dp"
+            app:icon="@drawable/ic_delete_forever"
+            app:iconTint="@color/midnight_on_error_container" />
+    </LinearLayout>
+</LinearLayout>

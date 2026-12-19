@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/midnight_background"
+    android:orientation="horizontal">
+
+    <com.google.android.material.navigationrail.NavigationRailView
+        android:id="@+id/main_nav_rail"
+        android:layout_width="80dp"
+        android:layout_height="match_parent"
+        android:background="@color/midnight_surface_container_low"
+        app:headerLayout="@layout/nav_rail_header"
+        app:itemActiveIndicatorStyle="@style/Widget.Amarok.NavIndicator"
+        app:itemIconTint="@color/nav_item_color_selector"
+        app:itemTextAppearanceActive="@style/TextAppearance.Amarok.LabelMedium"
+        app:itemTextAppearanceInactive="@style/TextAppearance.Amarok.LabelMedium"
+        app:itemTextColor="@color/nav_item_color_selector"
+        app:labelVisibilityMode="labeled"
+        app:menu="@menu/bottom_nav_menu"
+        app:menuGravity="center" />
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        android:background="@color/midnight_outline_variant" />
+
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical">
+
+        <LinearLayout
+            android:id="@+id/main_top_bar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/midnight_background"
+            android:gravity="center_vertical"
+            android:minHeight="64dp"
+            android:orientation="horizontal"
+            android:paddingHorizontal="24dp"
+            android:paddingVertical="8dp">
+
+            <FrameLayout
+                android:id="@+id/main_logo_badge"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:background="@drawable/bg_soft_square"
+                android:backgroundTint="@color/midnight_primary_container">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:contentDescription="@string/app_name"
+                    android:src="@drawable/ic_paw"
+                    app:tint="@color/midnight_on_primary_container" />
+
+            </FrameLayout>
+
+            <TextView
+                android:id="@+id/main_header_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:layout_weight="1"
+                android:ellipsize="end"
+                android:maxLines="1"
+                android:text="@string/app_name"
+                android:textAppearance="@style/TextAppearance.Amarok.TitleLarge"
+                android:textColor="@color/midnight_on_surface" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/main_btn_lock_vault"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="@string/lock_vault_now"
+                app:icon="@drawable/ic_lock"
+                app:iconSize="22dp"
+                app:iconTint="@color/midnight_on_surface_variant" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/main_btn_settings"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:contentDescription="Settings"
+                app:icon="@drawable/ic_settings"
+                app:iconSize="22dp"
+                app:iconTint="@color/midnight_on_surface_variant" />
+
+        </LinearLayout>
+
+        <FrameLayout
+            android:id="@+id/main_panel_host"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
+
+            <include layout="@layout/panel_dashboard" />
+
+            <include layout="@layout/panel_files" />
+
+            <include layout="@layout/panel_apps" />
+
+            <include layout="@layout/panel_scheduling" />
+
+            <include layout="@layout/panel_security" />
+
+            <include layout="@layout/panel_settings" />
+
+            <nl.dionsegijn.konfetti.xml.KonfettiView
+                android:id="@+id/main_konfetti_view"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </FrameLayout>
+
+    </LinearLayout>
+
+</LinearLayout>

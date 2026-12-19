@@ -1,0 +1,656 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/panel_security"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:clipToPadding="false"
+    android:fillViewport="true"
+    android:paddingBottom="28dp"
+    android:visibility="gone">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="8dp">
+
+        <!-- APP LOCK -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginBottom="10dp"
+            android:letterSpacing="0.08"
+            android:text="APP LOCK"
+            android:textAppearance="@style/TextAppearance.Amarok.LabelMedium"
+            android:textColor="@color/midnight_on_surface_variant" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/security_card_applock"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/midnight_surface_container"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/midnight_outline_variant"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:minHeight="76dp"
+                android:orientation="horizontal"
+                android:padding="16dp">
+
+                <FrameLayout
+                    android:layout_width="44dp"
+                    android:layout_height="44dp"
+                    android:background="@drawable/bg_soft_square"
+                    android:backgroundTint="@color/midnight_primary_container">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:layout_gravity="center"
+                        android:contentDescription="App Lock"
+                        android:src="@drawable/ic_admin_panel"
+                        app:tint="@color/midnight_on_primary_container" />
+
+                </FrameLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="App Lock"
+                        android:textAppearance="@style/TextAppearance.Amarok.TitleMedium"
+                        android:textColor="@color/midnight_on_surface" />
+
+                    <TextView
+                        android:id="@+id/security_tv_applock_summary"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Per-app 6-digit PIN, Pattern &amp; Biometric"
+                        android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                        android:textColor="@color/midnight_on_surface_variant" />
+
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="Configure App Lock"
+                    android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/midnight_on_surface_variant" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- UNLOCK METHODS -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"
+            android:letterSpacing="0.08"
+            android:text="UNLOCK METHODS"
+            android:textAppearance="@style/TextAppearance.Amarok.LabelMedium"
+            android:textColor="@color/midnight_on_surface_variant" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/midnight_surface_container"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/midnight_outline_variant"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="6dp">
+
+                <!-- 6-digit PIN -->
+                <LinearLayout
+                    android:id="@+id/security_row_pin"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="64dp"
+                    android:orientation="horizontal"
+                    android:paddingVertical="10dp">
+
+                    <FrameLayout
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:background="@drawable/bg_soft_square"
+                        android:backgroundTint="@color/midnight_surface_container_high">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="6-digit PIN lock"
+                            android:src="@drawable/ic_lock"
+                            app:tint="@color/midnight_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="6-digit PIN"
+                            android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                            android:textColor="@color/midnight_on_surface" />
+
+                        <TextView
+                            android:id="@+id/security_tv_pin_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:text="Not set · Tap to configure"
+                            android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                            android:textColor="@color/midnight_on_surface_variant" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/security_switch_passcode"
+                        style="@style/Widget.Amarok.MaterialSwitch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/midnight_outline_variant" />
+
+                <!-- Hex Pattern -->
+                <LinearLayout
+                    android:id="@+id/security_row_pattern"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="?attr/selectableItemBackground"
+                    android:clickable="true"
+                    android:focusable="true"
+                    android:gravity="center_vertical"
+                    android:minHeight="64dp"
+                    android:orientation="horizontal"
+                    android:paddingVertical="10dp">
+
+                    <FrameLayout
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:background="@drawable/bg_soft_square"
+                        android:backgroundTint="@color/midnight_surface_container_high">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="Hex pattern lock"
+                            android:src="@drawable/ic_pattern"
+                            app:tint="@color/midnight_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/pattern_lock"
+                            android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                            android:textColor="@color/midnight_on_surface" />
+
+                        <TextView
+                            android:id="@+id/security_tv_pattern_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:text="Not set · Tap to configure"
+                            android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                            android:textColor="@color/midnight_on_surface_variant" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/security_switch_pattern"
+                        style="@style/Widget.Amarok.MaterialSwitch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                <!-- Invisible Pattern (shown only when Hex Pattern is active) -->
+                <LinearLayout
+                    android:id="@+id/security_group_invis_pattern"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:background="@color/midnight_outline_variant" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:minHeight="60dp"
+                        android:orientation="horizontal"
+                        android:paddingVertical="8dp">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_marginStart="9dp"
+                            android:contentDescription="Invisible pattern path"
+                            android:src="@drawable/visibility_off_24dp"
+                            app:tint="@color/midnight_secondary" />
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_marginStart="23dp"
+                            android:layout_marginEnd="14dp"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Hide pattern lines"
+                                android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                                android:textColor="@color/midnight_on_surface" />
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Keep pattern invisible while drawing"
+                                android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                                android:textColor="@color/midnight_on_surface_variant" />
+
+                        </LinearLayout>
+
+                        <com.google.android.material.materialswitch.MaterialSwitch
+                            android:id="@+id/security_switch_invis_pattern"
+                            style="@style/Widget.Amarok.MaterialSwitch"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content" />
+
+                    </LinearLayout>
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="@color/midnight_outline_variant" />
+
+                <!-- Biometric Unlock -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="64dp"
+                    android:orientation="horizontal"
+                    android:paddingVertical="10dp">
+
+                    <FrameLayout
+                        android:layout_width="38dp"
+                        android:layout_height="38dp"
+                        android:background="@drawable/bg_soft_square"
+                        android:backgroundTint="@color/midnight_surface_container_high">
+
+                        <ImageView
+                            android:layout_width="20dp"
+                            android:layout_height="20dp"
+                            android:layout_gravity="center"
+                            android:contentDescription="Biometric unlock"
+                            android:src="@drawable/fingerprint_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+                            app:tint="@color/midnight_primary" />
+                    </FrameLayout>
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="Biometric unlock"
+                            android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                            android:textColor="@color/midnight_on_surface" />
+
+                        <TextView
+                            android:id="@+id/security_tv_biometric_status"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="1dp"
+                            android:text="Fingerprint or face verification"
+                            android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                            android:textColor="@color/midnight_on_surface_variant" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/security_switch_biometric"
+                        style="@style/Widget.Amarok.MaterialSwitch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- STEALTH & PROTECTION -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"
+            android:letterSpacing="0.08"
+            android:text="STEALTH &amp; PROTECTION"
+            android:textAppearance="@style/TextAppearance.Amarok.LabelMedium"
+            android:textColor="@color/midnight_on_surface_variant" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/midnight_surface_container"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/midnight_outline_variant"
+            app:strokeWidth="1dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:minHeight="56dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="22dp"
+                        android:layout_height="22dp"
+                        android:contentDescription="Calendar disguise"
+                        android:src="@drawable/calendar_month_24dp_1f1f1f_fill0_wght400_grad0_opsz24"
+                        app:tint="@color/midnight_secondary" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="14dp"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/disguise"
+                            android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                            android:textColor="@color/midnight_on_surface" />
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/disguise_description"
+                            android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                            android:textColor="@color/midnight_on_surface_variant" />
+
+                    </LinearLayout>
+
+                    <com.google.android.material.materialswitch.MaterialSwitch
+                        android:id="@+id/security_switch_disguise"
+                        style="@style/Widget.Amarok.MaterialSwitch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content" />
+
+                </LinearLayout>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="14dp"
+                    android:background="@color/midnight_outline_variant" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Duress &amp; Decoy 6-digit PINs"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+
+                <TextView
+                    android:id="@+id/security_tv_duress_summary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Decoy empty-vault PIN or emergency wipe code"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/security_btn_configure_duress"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/midnight_surface_container_high"
+                    android:text="Configure Duress &amp; Decoy PINs"
+                    android:textColor="@color/midnight_primary"
+                    app:cornerRadius="12dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="14dp"
+                    android:background="@color/midnight_outline_variant" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Automatic Relock"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+
+                <TextView
+                    android:id="@+id/security_tv_auto_relock_summary"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Current timeout: Immediately"
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/security_btn_configure_auto_relock"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/midnight_surface_container_high"
+                    android:text="Set auto-relock timeout"
+                    android:textColor="@color/midnight_primary"
+                    app:cornerRadius="12dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="14dp"
+                    android:background="@color/midnight_outline_variant" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/switch_app_hider"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+
+                <TextView
+                    android:id="@+id/security_tv_app_hider_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Current Mode: NoneAppHider"
+                    android:textAppearance="@style/TextAppearance.Amarok.Mono"
+                    android:textColor="@color/midnight_on_surface_variant"
+                    android:textSize="11sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/security_btn_change_app_hider"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/midnight_surface_container_high"
+                    android:text="Change app hider engine"
+                    android:textColor="@color/midnight_primary"
+                    app:cornerRadius="12dp" />
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="14dp"
+                    android:background="@color/midnight_outline_variant" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/switch_file_hider"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleSmall"
+                    android:textColor="@color/midnight_on_surface" />
+
+                <TextView
+                    android:id="@+id/security_tv_file_hider_info"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Current Mode: ObfuscateFileHider"
+                    android:textAppearance="@style/TextAppearance.Amarok.Mono"
+                    android:textColor="@color/midnight_on_surface_variant"
+                    android:textSize="11sp" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/security_btn_change_file_hider"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="@color/midnight_surface_container_high"
+                    android:text="Change file hider engine"
+                    android:textColor="@color/midnight_primary"
+                    app:cornerRadius="12dp" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- EMERGENCY WIPE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:layout_marginTop="22dp"
+            android:layout_marginBottom="10dp"
+            android:letterSpacing="0.08"
+            android:text="DANGER ZONE"
+            android:textAppearance="@style/TextAppearance.Amarok.LabelMedium"
+            android:textColor="@color/midnight_error" />
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/midnight_surface_container"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/midnight_error_container"
+            app:strokeWidth="1.5dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/emergency_wipe"
+                    android:textAppearance="@style/TextAppearance.Amarok.TitleMedium"
+                    android:textColor="@color/midnight_error" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="Irreversibly purge protected folders, unlink hidden apps, and wipe vault credentials."
+                    android:textAppearance="@style/TextAppearance.Amarok.BodySmall"
+                    android:textColor="@color/midnight_on_surface_variant" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/security_btn_arm_wipe"
+                    style="@style/Widget.Material3.Button"
+                    android:layout_width="match_parent"
+                    android:layout_height="48dp"
+                    android:layout_marginTop="12dp"
+                    android:backgroundTint="@color/midnight_error_container"
+                    android:text="@string/emergency_wipe"
+                    android:textColor="@color/midnight_on_error_container"
+                    app:cornerRadius="24dp"
+                    app:icon="@drawable/ic_delete_forever"
+                    app:iconTint="@color/midnight_on_error_container" />
+
+            </LinearLayout>
+
+        </com.google.android.material.card.MaterialCardView>
+
+    </LinearLayout>
+
+</androidx.core.widget.NestedScrollView>

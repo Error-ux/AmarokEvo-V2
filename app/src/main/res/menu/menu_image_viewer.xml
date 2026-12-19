@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_img_rotate"
+        android:icon="@drawable/ic_rotate_right"
+        android:title="Rotate 90°"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_img_slideshow"
+        android:icon="@drawable/ic_play_arrow"
+        android:title="Slideshow"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_img_share"
+        android:icon="@drawable/ic_share"
+        android:title="Share"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_img_external"
+        android:icon="@drawable/ic_open"
+        android:title="Open with external app"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_img_info"
+        android:icon="@drawable/ic_info"
+        android:title="EXIF &amp; Image Details"
+        app:showAsAction="never" />
+</menu>

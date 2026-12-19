@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/midnight_surface_container"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <View
+        android:layout_width="36dp"
+        android:layout_height="4dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_soft_square"
+        android:backgroundTint="@color/midnight_outline_variant" />
+
+    <!-- App Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <ImageView
+            android:id="@+id/per_app_iv_icon"
+            android:layout_width="44dp"
+            android:layout_height="44dp"
+            android:contentDescription="App icon"
+            android:src="@drawable/ic_null" />
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/per_app_tv_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="App Name"
+                android:textAppearance="@style/TextAppearance.Amarok.TitleMedium"
+                android:textColor="@color/midnight_on_surface"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/per_app_tv_pkg"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/space_mono"
+                android:text="com.example.app"
+                android:textColor="@color/midnight_on_surface_variant"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="Unlock Method"
+        android:textAppearance="@style/TextAppearance.Amarok.LabelLarge"
+        android:textColor="@color/midnight_on_surface_variant" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/per_app_cg_method"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_method_global"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Default" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_method_pin"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="6-digit PIN" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_method_pattern"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hex Pattern" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_method_bio"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Biometric" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Autolock Timing"
+        android:textAppearance="@style/TextAppearance.Amarok.LabelLarge"
+        android:textColor="@color/midnight_on_surface_variant" />
+
+    <com.google.android.material.chip.ChipGroup
+        android:id="@+id/per_app_cg_relock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        app:selectionRequired="true"
+        app:singleSelection="true">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_relock_global"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Global" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_relock_immediate"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Immediate" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_relock_30s"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="After 30s" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/per_app_relock_screen_off"
+            style="@style/Widget.Amarok.Chip.Filter"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Screen off" />
+    </com.google.android.material.chip.ChipGroup>
+
+    <!-- Privacy Flags -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:layout_marginTop="14dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hide prompt from Recents"
+            android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
+            android:textColor="@color/midnight_on_surface" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/per_app_sw_recents"
+            style="@style/Widget.Amarok.MaterialSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="52dp"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Blur preview snapshot"
+            android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
+            android:textColor="@color/midnight_on_surface" />
+
+        <com.google.android.material.materialswitch.MaterialSwitch
+            android:id="@+id/per_app_sw_blur"
+            style="@style/Widget.Amarok.MaterialSwitch"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="18dp"
+        android:gravity="end"
+        android:orientation="horizontal">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/per_app_btn_cancel"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="@string/cancel"
+            android:textColor="@color/midnight_on_surface_variant" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/per_app_btn_save"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginStart="8dp"
+            android:text="@string/save_rule"
+            android:textColor="@color/midnight_on_primary"
+            app:backgroundTint="@color/midnight_primary"
+            app:cornerRadius="999dp" />
+    </LinearLayout>
+
+</LinearLayout>

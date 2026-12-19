@@ -1,0 +1,76 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.Amarok" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">false</item>
+        <item name="android:windowBackground">@color/midnight_background</item>
+
+        <item name="colorPrimary">@color/midnight_primary</item>
+        <item name="colorOnPrimary">@color/midnight_on_primary</item>
+        <item name="colorPrimaryContainer">@color/midnight_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/midnight_on_primary_container</item>
+
+        <item name="colorSecondary">@color/midnight_secondary</item>
+        <item name="colorOnSecondary">@color/midnight_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/midnight_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/midnight_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/midnight_tertiary</item>
+        <item name="colorOnTertiary">@color/midnight_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/midnight_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/midnight_on_tertiary_container</item>
+
+        <item name="colorError">@color/midnight_error</item>
+        <item name="colorOnError">@color/midnight_on_error</item>
+        <item name="colorErrorContainer">@color/midnight_error_container</item>
+        <item name="colorOnErrorContainer">@color/midnight_on_error_container</item>
+
+        <item name="colorSurface">@color/midnight_surface</item>
+        <item name="colorOnSurface">@color/midnight_on_surface</item>
+        <item name="colorSurfaceVariant">@color/midnight_surface_container</item>
+        <item name="colorOnSurfaceVariant">@color/midnight_on_surface_variant</item>
+        <item name="colorSurfaceContainerLowest">@color/midnight_surface_container_lowest</item>
+        <item name="colorSurfaceContainerLow">@color/midnight_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/midnight_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/midnight_surface_container_high</item>
+        <item name="colorSurfaceContainerHighest">@color/midnight_surface_container_highest</item>
+        <item name="colorOutline">@color/midnight_outline</item>
+        <item name="colorOutlineVariant">@color/midnight_outline_variant</item>
+
+        <item name="fontFamily">@font/geist</item>
+        <item name="android:fontFamily">@font/geist</item>
+        <item name="textAppearanceDisplaySmall">@style/TextAppearance.Amarok.DisplaySmall</item>
+        <item name="textAppearanceHeadlineMedium">@style/TextAppearance.Amarok.HeadlineMedium</item>
+        <item name="textAppearanceHeadlineSmall">@style/TextAppearance.Amarok.HeadlineSmall</item>
+        <item name="textAppearanceTitleLarge">@style/TextAppearance.Amarok.TitleLarge</item>
+        <item name="textAppearanceTitleMedium">@style/TextAppearance.Amarok.TitleMedium</item>
+        <item name="textAppearanceTitleSmall">@style/TextAppearance.Amarok.TitleSmall</item>
+        <item name="textAppearanceBodyLarge">@style/TextAppearance.Amarok.BodyLarge</item>
+        <item name="textAppearanceBodyMedium">@style/TextAppearance.Amarok.BodyMedium</item>
+        <item name="textAppearanceBodySmall">@style/TextAppearance.Amarok.BodySmall</item>
+        <item name="textAppearanceLabelLarge">@style/TextAppearance.Amarok.LabelLarge</item>
+        <item name="textAppearanceLabelMedium">@style/TextAppearance.Amarok.LabelMedium</item>
+        <item name="textAppearanceLabelSmall">@style/TextAppearance.Amarok.LabelSmall</item>
+
+        <item name="preferenceTheme">@style/Theme.Amarok.Preference</item>
+        <item name="materialSwitchStyle">@style/Widget.Amarok.MaterialSwitch</item>
+        <item name="switchStyle">@style/Widget.Amarok.MaterialSwitch</item>
+        <item name="bottomSheetDialogTheme">@style/ThemeOverlay.Amarok.BottomSheetDialog</item>
+    </style>
+
+    <style name="Widget.Amarok.MaterialSwitch" parent="Widget.Material3.CompoundButton.MaterialSwitch">
+        <item name="thumbTint">@color/switch_thumb_selector</item>
+        <item name="trackTint">@color/switch_track_selector</item>
+        <item name="trackDecorationTint">@color/switch_track_decoration_selector</item>
+        <item name="thumbIconTint">@color/midnight_on_primary</item>
+    </style>
+
+    <style name="Theme.Amarok.Preference" parent="@style/PreferenceThemeOverlay.Rikka.Material3">
+        <item name="android:tint">?attr/colorOnBackground</item>
+        <item name="materialSwitchStyle">@style/Widget.Amarok.MaterialSwitch</item>
+        <item name="switchStyle">@style/Widget.Amarok.MaterialSwitch</item>
+    </style>
+
+</resources>

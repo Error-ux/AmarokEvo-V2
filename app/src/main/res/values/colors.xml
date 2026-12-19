@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dark_grey">#141317</color>
+    <color name="grey">#2B292D</color>
+    <color name="light_grey">#CBC4D0</color>
+    <color name="orange">#EFE588</color>
+
+    <!-- Calendar Disguise (Aligned with Midnight Violet) -->
+    <color name="calendar_selection_color">#EBDDFF</color>
+    <color name="calendar_inactive_text_color">#736E7A</color>
+    <color name="calendar_bg">#141317</color>
+    <color name="calendar_bg_light">#1D1B1F</color>
+    <color name="calendar_bg_secondary">#4A357A</color>
+    <color name="calendar_white_light">#736E7A</color>
+    <color name="calendar_white">#E7E1E7</color>
+    <color name="calendar_spotlight_bg">#CC0F0D11</color>
+
+    <!-- Midnight Violet M3 Core Palette (amarokevo_m3_design_system) -->
+    <color name="midnight_background">#141317</color>
+    <color name="midnight_surface">#141317</color>
+    <color name="midnight_surface_dim">#141317</color>
+    <color name="midnight_surface_bright">#3B383D</color>
+    <color name="midnight_surface_container_lowest">#0F0D11</color>
+    <color name="midnight_surface_container_low">#1D1B1F</color>
+    <color name="midnight_surface_container">#211F23</color>
+    <color name="midnight_surface_container_high">#2B292D</color>
+    <color name="midnight_surface_container_highest">#363438</color>
+
+    <color name="midnight_primary">#EBDDFF</color>
+    <color name="midnight_on_primary">#39255E</color>
+    <color name="midnight_primary_container">#4A357A</color>
+    <color name="midnight_on_primary_container">#EBDDFF</color>
+
+    <color name="midnight_secondary">#CEC1DF</color>
+    <color name="midnight_on_secondary">#352C44</color>
+    <color name="midnight_secondary_container">#4E455D</color>
+    <color name="midnight_on_secondary_container">#C0B3D1</color>
+
+    <color name="midnight_tertiary">#EFE588</color>
+    <color name="midnight_on_tertiary">#353100</color>
+    <color name="midnight_tertiary_container">#D2C96F</color>
+    <color name="midnight_on_tertiary_container">#5A5401</color>
+
+    <color name="midnight_error">#FFB4AB</color>
+    <color name="midnight_on_error">#690005</color>
+    <color name="midnight_error_container">#93000A</color>
+    <color name="midnight_on_error_container">#FFDAD6</color>
+
+    <color name="midnight_on_surface">#E7E1E7</color>
+    <color name="midnight_on_surface_variant">#CBC4D0</color>
+    <color name="midnight_outline">#958E9A</color>
+    <color name="midnight_outline_variant">#49454F</color>
+</resources>

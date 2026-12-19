@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_text_search"
+        android:icon="@drawable/ic_search"
+        android:title="Search in File"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_text_line_numbers"
+        android:title="Toggle Line Numbers"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_zoom_in"
+        android:title="Increase Font Size (+)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_zoom_out"
+        android:title="Decrease Font Size (-)"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_wrap"
+        android:title="Toggle Word Wrap"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_font"
+        android:title="Toggle Monospace"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_copy"
+        android:title="Copy All Text"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/menu_text_share"
+        android:icon="@drawable/ic_share"
+        android:title="Share"
+        app:showAsAction="ifRoom" />
+    <item
+        android:id="@+id/menu_text_external"
+        android:icon="@drawable/ic_open"
+        android:title="Open with external app"
+        app:showAsAction="never" />
+</menu>
