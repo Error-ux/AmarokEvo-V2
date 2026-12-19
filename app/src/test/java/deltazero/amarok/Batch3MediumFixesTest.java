@@ -37,7 +37,6 @@ import deltazero.amarok.mpvex.NetworkStreamBrowserActivity;
 import deltazero.amarok.ui.AddFolderActivity;
 import deltazero.amarok.ui.FileListAdapter;
 import deltazero.amarok.utils.FileTreeHelper;
-import deltazero.amarok.utils.UpdateUtil;
 
 @RunWith(RobolectricTestRunner.class)
 public class Batch3MediumFixesTest {
@@ -205,13 +204,5 @@ public class Batch3MediumFixesTest {
         assertEquals("Movies/2026: Best", split[1]);
         assertNull(AddFolderActivity.splitDocumentTreeUriPath("/tree/no_colon"));
         assertNull(AddFolderActivity.splitDocumentTreeUriPath(null));
-    }
-
-    @Test
-    public void testM16_updateUtilVersionComparison() {
-        assertTrue(UpdateUtil.isNewerVersion("1.2.3", "v1.2.4"));
-        assertTrue(UpdateUtil.isNewerVersion("v1.9.0", "2.0.0"));
-        assertFalse(UpdateUtil.isNewerVersion("v2.0.0", "2.0.0"));
-        assertFalse(UpdateUtil.isNewerVersion("2.1.0", "v2.0.9"));
     }
 }

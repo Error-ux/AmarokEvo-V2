@@ -50,7 +50,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:text="Unlock amarokEvo"
+            android:text="Unlock AmarokEvo"
             android:textAppearance="@style/TextAppearance.Amarok.HeadlineSmall"
             android:textColor="@color/midnight_on_surface"
             android:textStyle="bold" />

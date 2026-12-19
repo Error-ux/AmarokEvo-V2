@@ -15,6 +15,6 @@ dependencyResolutionManagement {
   }
 }
 
-rootProject.name = "Amarok"
+rootProject.name = "AmarokEvo"
 
 include(":app")

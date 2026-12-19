@@ -70,7 +70,6 @@ import deltazero.amarok.utils.PermissionUtil;
 import deltazero.amarok.utils.SecurityUtil;
 import deltazero.amarok.utils.StealthScheduler;
 import deltazero.amarok.utils.SwitchLocaleUtil;
-import deltazero.amarok.utils.UpdateUtil;
 import deltazero.amarok.utils.XHidePrefBridge;
 import nl.dionsegijn.konfetti.xml.KonfettiView;
 
@@ -141,13 +140,11 @@ public class MainActivity extends AmarokActivity {
     private MaterialSwitch switchSettingsLiveStatus, switchSettingsBlockScreenshots, switchSettingsHideRecents,
             switchSettingsDisableSecurityUnhidden, switchSettingsDisableToasts, switchSettingsEnablePanicButton,
             switchSettingsEnableAutoHide, switchSettingsEnableXHide, switchSettingsDisableOnlyWithXHide,
-            switchSettingsDynamicColor, switchSettingsInvertTitleColor, switchSettingsAutoUpdate;
-    private MaterialButton btnPanicColor, btnSettingsDarkTheme, btnSettingsLanguage, btnSettingsCheckUpdate,
-            btnSettingsUpdateChannel, btnSettingsForceUnhide, btnSettingsUsage, btnSettingsGithub,
-            btnSettingsTelegram, btnSettingsParticipateTranslation;
+            switchSettingsDynamicColor, switchSettingsInvertTitleColor;
+    private MaterialButton btnPanicColor, btnSettingsDarkTheme, btnSettingsLanguage, btnSettingsForceUnhide;
     private Slider sliderAutoHideDelay;
     private TextView tvAutoHideDelaySummary, tvXposedStatus, tvSettingsDarkThemeSummary,
-            tvSettingsVersionSummary, tvSettingsUpdateChannelSummary;
+            tvSettingsVersionSummary;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -193,9 +190,6 @@ public class MainActivity extends AmarokActivity {
                     .show();
         });
 
-        if (PrefMgr.getEnableAutoUpdate()) {
-            UpdateUtil.checkAndNotify(this, true);
-        }
     }
 
     @Override
@@ -332,19 +326,11 @@ public class MainActivity extends AmarokActivity {
         switchSettingsDisableOnlyWithXHide = findViewById(R.id.settings_switch_disable_only_with_xhide);
         switchSettingsDynamicColor = findViewById(R.id.settings_switch_dynamic_color);
         switchSettingsInvertTitleColor = findViewById(R.id.settings_switch_invert_title_color);
-        switchSettingsAutoUpdate = findViewById(R.id.settings_switch_auto_update);
         btnSettingsDarkTheme = findViewById(R.id.settings_btn_dark_theme);
         btnSettingsLanguage = findViewById(R.id.settings_btn_language);
-        btnSettingsCheckUpdate = findViewById(R.id.settings_btn_check_update);
-        btnSettingsUpdateChannel = findViewById(R.id.settings_btn_update_channel);
         btnSettingsForceUnhide = findViewById(R.id.settings_btn_force_unhide);
-        btnSettingsUsage = findViewById(R.id.settings_btn_usage);
-        btnSettingsGithub = findViewById(R.id.settings_btn_github);
-        btnSettingsTelegram = findViewById(R.id.settings_btn_telegram);
-        btnSettingsParticipateTranslation = findViewById(R.id.settings_btn_participate_translation);
         tvSettingsDarkThemeSummary = findViewById(R.id.settings_tv_dark_theme_summary);
         tvSettingsVersionSummary = findViewById(R.id.settings_tv_version_summary);
-        tvSettingsUpdateChannelSummary = findViewById(R.id.settings_tv_update_channel_summary);
     }
 
     private void applyAdaptiveInsets() {
@@ -593,11 +579,6 @@ public class MainActivity extends AmarokActivity {
                     .setTitle(R.string.welcome_title)
                     .setMessage(R.string.welcome_msg)
                     .setPositiveButton(R.string.ok, (d, w) -> PermissionUtil.requestStoragePermission(this))
-                    .setNegativeButton(R.string.view_github_repo, (d, w) -> {
-                        startActivity(new Intent(Intent.ACTION_VIEW,
-                                Uri.parse("https://github.com/deltazefiro/Amarok-Hider")));
-                        PermissionUtil.requestStoragePermission(this);
-                    })
                     .setOnCancelListener(d -> PermissionUtil.requestStoragePermission(this))
                     .show();
             PrefMgr.setShowWelcome(false);
@@ -1115,7 +1096,7 @@ public class MainActivity extends AmarokActivity {
 
         new MaterialAlertDialogBuilder(this)
                 .setTitle("Configure Decoy Vault PIN")
-                .setMessage("Unlocks Amarok into an empty benign vault with no hidden files or apps revealed.")
+                .setMessage("Unlocks AmarokEvo into an empty benign vault with no hidden files or apps revealed.")
                 .setView(input)
                 .setPositiveButton("Save", (dialog, which) -> {
                     String pin = input.getText().toString();
@@ -1372,36 +1353,11 @@ public class MainActivity extends AmarokActivity {
             Toast.makeText(this, R.string.apply_on_restart, Toast.LENGTH_SHORT).show();
         });
 
-        String appVersionName = "0.10.1";
+        String appVersionName = "1.0.0";
         try {
             appVersionName = getPackageManager().getPackageInfo(getPackageName(), 0).versionName;
         } catch (Exception ignore) {}
-        tvSettingsVersionSummary.setText(getString(R.string.check_update_description, appVersionName));
-        btnSettingsCheckUpdate.setOnClickListener(v -> UpdateUtil.checkAndNotify(this, false));
-
-        UpdateUtil.UpdateChannel currentChannel = PrefMgr.getUpdateChannel();
-        tvSettingsUpdateChannelSummary.setText("Channel: " + (currentChannel == UpdateUtil.UpdateChannel.RELEASE ? "Stable releases" : "Beta channel"));
-        btnSettingsUpdateChannel.setOnClickListener(v -> {
-            String[] channels = {"Stable releases", "Beta channel"};
-            UpdateUtil.UpdateChannel active = PrefMgr.getUpdateChannel();
-            new MaterialAlertDialogBuilder(this)
-                    .setTitle(R.string.update_channel)
-                    .setSingleChoiceItems(channels, active == UpdateUtil.UpdateChannel.RELEASE ? 0 : 1, (dialog, which) -> {
-                        String next = (which == 0) ? UpdateUtil.UpdateChannel.RELEASE.name() : UpdateUtil.UpdateChannel.BETA.name();
-                        PrefMgr.getPrefs().edit().putString(PrefMgr.UPDATE_CHANNEL, next).apply();
-                        tvSettingsUpdateChannelSummary.setText("Channel: " + channels[which]);
-                        dialog.dismiss();
-                    })
-                    .setNegativeButton(R.string.cancel, null)
-                    .show();
-        });
-
-        switchSettingsAutoUpdate.setChecked(PrefMgr.getPrefs().getBoolean(PrefMgr.IS_ENABLE_AUTO_UPDATE, true));
-        switchSettingsAutoUpdate.setOnCheckedChangeListener((buttonView, isChecked) -> {
-            if (buttonView.isPressed()) {
-                PrefMgr.getPrefs().edit().putBoolean(PrefMgr.IS_ENABLE_AUTO_UPDATE, isChecked).apply();
-            }
-        });
+        tvSettingsVersionSummary.setText(getString(R.string.app_name) + " · Version " + appVersionName);
 
         btnSettingsForceUnhide.setOnClickListener(v -> new MaterialAlertDialogBuilder(this)
                 .setTitle(R.string.force_unhide)
@@ -1413,15 +1369,6 @@ public class MainActivity extends AmarokActivity {
                 })
                 .setNegativeButton(R.string.cancel, null)
                 .show());
-
-        btnSettingsUsage.setOnClickListener(v ->
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.doc_url)))));
-        btnSettingsGithub.setOnClickListener(v ->
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://github.com/deltazefiro/Amarok-Hider"))));
-        btnSettingsTelegram.setOnClickListener(v ->
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://t.me/amarok_dev"))));
-        btnSettingsParticipateTranslation.setOnClickListener(v ->
-                startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse("https://hosted.weblate.org/engage/amarok-hider/"))));
     }
 
     public void changeStatus(View view) {

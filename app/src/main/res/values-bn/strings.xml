@@ -43,7 +43,4 @@
     <string name="path_duplicated_description"><u>\'%1$s\'</u>\n\nএটি রয়েছে\n\n<u>\'%2$s\'</u></string>
     <string name="no_apphider">\"আরও সেটিংস\" থেকে অ্যাপ-লুকানোর মোড নির্বাচন করুন।</string>
     <string name="root_not_ava">রুট অ্যাক্সেস পাওয়া যায়নি।</string>
-    <string name="check_update_on_start">স্বয়ংক্রিয় আপডেট</string>
-    <string name="check_update_on_start_description">স্টার্টআপে নতুন ভার্সন আছে কিনা তা পরীক্ষা করুন।</string>
-    <string name="check_update">আপডেটের জন্য পরীক্ষা করুন</string>
 </resources>

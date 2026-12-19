@@ -35,7 +35,6 @@
 \n\t 1. Klicken Sie auf \"Diesen Ordner verwenden\", um den Ordner auszuwählen
 \n\t 2. Wählen Sie immer die Datei aus dem lokalen Speicher
 \n\t(Sie können von der rechten Seite des Bildschirms schieben, um lokale Dateien zu öffnen)</string>
-    <string name="check_update_on_start">Automatische Aktualisierung</string>
     <string name="apphider_shizuku_description">App-Verstecken mit Shizuku (oder Sui).
 \nEmpfohlen, wenn Ihr Gerät mit Android 11+ läuft oder das Xposed-Framework hat. Installiertes und aktives Shizuku oder Sui erforderlich.
 \n</string>
@@ -47,19 +46,11 @@
     <string name="dsm_permission_denied">DSM: Erlaubnis verweigert</string>
     <string name="remove_hide_path">Pfad verbergen entfernen\?</string>
     <string name="root_not_ava">Root-Zugriff nicht möglich.</string>
-    <string name="check_update_on_start_description">Prüfen Sie, ob es beim Start von Amarok Aktualisierungen gibt.</string>
-    <string name="check_update">Aktualisierung überprüfen</string>
-    <string name="check_update_description">Aktuelle Version: %s</string>
-    <string name="update_description">Amarok %s (%d) ist zum Herunterladen und Installieren verfügbar.</string>
     <string name="manually_set_path_description">Achtung! Der manuell eingegebene Pfad **überspringt** die Validierung. Bitte stellen Sie sicher, dass der Pfad gültig ist.</string>
     <string name="apphider_none_description">Deaktivieren Sie die HideApp-Funktion.</string>
-    <string name="update_ava">Neue Version verfügbar</string>
     <string name="never">Niemals</string>
-    <string name="no_update_ava">Noch keine Aktualisierung verfügbar.</string>
     <string name="manually_set_path">Pfad manuell festlegen</string>
-    <string name="view_github_repo">GitHub Repo anzeigen</string>
     <string name="apphider_root">Root-Modus</string>
-    <string name="update">Aktualisierung</string>
     <string name="shizuku_permission_denied">Shizuku: Erlaubnis verweigert</string>
     <string name="shizuku_hidden_api_error">App kann nicht versteckt werden: IPackageManager api kann nicht abgerufen werden.</string>
     <string name="shizuku_pre_v11">Nicht unterstützte Shizuku-Version: Vor-v11. Bitte aktualisieren Sie Ihr Shizuku.</string>
@@ -80,13 +71,11 @@
     <string name="obfuscate_filename_description">Macht den Dateinamen für Menschen unlesbar. Eine Grundfunktion zum Verstecken von Dateien, die nicht deaktiviert werden kann.</string>
     <string name="security">Sicherheit</string>
     <string name="obfuscate_text_file_description_enhanced">Nicht empfohlen. Eine erweiterte Version von \"Vollständige Verschleierung von Textdateien\". Verwenden Sie diese Option nur, wenn sich die Standardmethode als unwirksam erweist. Sie verlangsamt den Verbergungsprozess drastisch.</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
     <string name="workmode">Arbeitsmodus</string>
     <string name="processing">Verarbeite…</string>
     <string name="misc">Sonst.</string>
     <string name="panic_button_description">Zeigen Sie eine schwebende Schaltfläche \"Notfall - Ausblenden\" über anderen Anwendungen an. Die Schaltfläche wird nur im eingeblendeten Zustand angezeigt.</string>
     <string name="failed_to_open_doc_tree">Systemdateiauswahl konnte nicht geöffnet werden</string>
-    <string name="in_app_update_failed">Neues Aktualisierung verfügbar, konnte aber nicht abgerufen werden. Bitte aktualisieren Sie manuell.</string>
     <string name="obfuscate_file_header">Dateiköpf verschleiern</string>
     <string name="obfuscate_file_header_description">Verschleiern Sie die Dateisignatur in der Dateiköpf, um die Datei \"beschädigt\" zu machen. Dies verhindert, dass die Datei durch die manuelle Auswahl von \"Öffnen mit\" geöffnet wird, kann aber den Prozess des Ausblendens der Datei verlangsamen.</string>
     <string name="remove_hide_path_description">Soll der Pfad \'%s\' aus dem Versteck entfernt werden?</string>
@@ -98,9 +87,6 @@
     <string name="path_duplicated_description"><u>\'%1$s\'</u>\n\nenthält\n\n<u>\'%2$s\'</u></string>
     <string name="obfuscate_text_file_description">Das Verschleiern von Dateiheadern hat keine Auswirkungen auf Textdateien. Wenn Sie diese Funktion aktivieren, werden Textdateien vollständig verschleiert.</string>
     <string name="obfuscate_text_file_enhanced">Textdatei vollständig verschleiern - Erweitert</string>
-    <string name="join_developer_channel">Entwickler-Kanal beitreten</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="alert_permission_denied">Display-over-apps-Erlaubnis verweigert.</string>
     <string name="alert_permission_request_title">Erlaubnis für Popup-Fenster erforderlich</string>
     <string name="alert_permission_request_message">Der Schwebe-Button benötigt die Berechtigung \"Popout-Fenster\", um zu funktionieren. Bitte finden Sie Amarok im Einstellungsmenü und erteilen Sie die Erlaubnis.</string>
@@ -118,8 +104,6 @@
     <string name="language">Sprache</string>
     <string name="invalid_path">Pfad ungültig.</string>
     <string name="dhizuku_permission_denied">Dhizuku: Berechtigung abgelehnt</string>
-    <string name="participate_translation">Helfen Sie bei der Übersetzung</string>
-    <string name="participate_translation_description">Helfen Sie uns, Amarok in Ihre Sprache zu übersetzen.</string>
     <string name="quick_hide">Schnelles Verstecken</string>
     <string name="search">Suche</string>
     <string name="notification_permission_request_title">Berechtigung für Benachrichtigungen erforderlich</string>
@@ -154,7 +138,6 @@
     <string name="disguise">App tarnen</string>
     <string name="disguise_description">Tarnt Amarok als Kalender.</string>
     <string name="quick_hide_notification_description">Zeige dauerhafte Benachrichtigung um Benutzer zu informieren wenn es nicht versteckt ist.</string>
-    <string name="calendar_about">Pure Calendar | von @koramA</string>
     <string name="dhizuku_not_init">Dhizuku: Der Dienst ist nicht verfügbar. Bitte stellen Sie sicher, dass Sie Dhizuku installiert und aktiviert haben.</string>
     <string name="filehider_obfuscate_description">Verschleierung von Dateinamen und Dateisignaturen. Es ist kein Root-Zugriff erforderlich. Die Verarbeitung kann einige Zeit in Anspruch nehmen.</string>
     <string name="welcome_msg">Amarok ist ein kostenloses und freies Tool zum Verstecken privater Dateien &amp; Anwendungen.

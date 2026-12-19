@@ -171,9 +171,14 @@ public class ImageViewerActivity extends AmarokActivity {
         File rawFile = new File(imageList.get(position));
         String decodedName = FileTreeHelper.getDecodedItemName(rawFile);
         toolbar.setTitle(decodedName);
-        String sizeFormatted = FileTreeHelper.formatSize(rawFile.length());
-        toolbar.setSubtitle(String.format(Locale.getDefault(), "%s • %d of %d",
-                sizeFormatted, position + 1, imageList.size()));
+        long rawLen = rawFile.length();
+        if (rawLen > 0) {
+            toolbar.setSubtitle(String.format(Locale.getDefault(), "%s • %d of %d",
+                    FileTreeHelper.formatSize(rawLen), position + 1, imageList.size()));
+        } else {
+            toolbar.setSubtitle(String.format(Locale.getDefault(), "%d of %d",
+                    position + 1, imageList.size()));
+        }
         tvCounter.setText(String.format(Locale.getDefault(), "%d / %d", position + 1, imageList.size()));
 
         btnPrev.setEnabled(position > 0);
@@ -320,10 +325,15 @@ public class ImageViewerActivity extends AmarokActivity {
                 if (!prepared.equals(raw)) {
                     ProtectedMediaManager.finishPlaybackIfUnleased(ImageViewerActivity.this, prepared);
                 }
+                final long preparedLen = prepared.exists() ? prepared.length() : 0L;
                 AppExecutors.postToMain(() -> {
                     if (isFinishing() || isDestroyed()) return;
                     if (position == currentIndex) {
                         loadingIndicator.setVisibility(View.GONE);
+                        if (preparedLen > 0) {
+                            toolbar.setSubtitle(String.format(Locale.getDefault(), "%s • %d of %d",
+                                    FileTreeHelper.formatSize(preparedLen), position + 1, imageList.size()));
+                        }
                     }
                     if (path.equals(holder.boundPath) && bmp != null) {
                         holder.imageView.setImageBitmap(bmp);

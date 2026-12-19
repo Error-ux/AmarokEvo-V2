@@ -22,17 +22,13 @@
     <string name="obfuscate_text_file_description">La ofuscación de los encabezados de archivo no tiene efecto en los archivos de texto. Al habilitar esta función, los archivos de texto se ofuscarán por completo.</string>
     <string name="obfuscate_text_file_enhanced">Ofuscación completa de archivos de texto - Mejorado</string>
     <string name="obfuscate_text_file_description_enhanced">No recomendado. Una versión mejorada de \"Ofuscar completamente los archivos de texto\". Utilice esta opción solo si el método estándar resulta ineficaz. Ralentiza significativamente el proceso de ocultación.</string>
-    <string name="join_developer_channel">Grupo de Telegram</string>
     <string name="processing">Procesando…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="alert_permission_denied">Permiso para mostrar sobre otras apps denegado.</string>
     <string name="alert_permission_request_title">Se requiere permiso para generar ventanas emergentes</string>
     <string name="workmode">Modo de trabajo</string>
     <string name="security">Seguridad</string>
     <string name="panic_button">Botón del pánico</string>
     <string name="panic_button_description">Muestra un botón flotante para ocultar rápidamente aplicaciones y archivos en caso de emergencia. Este botón aparece sobre todas las demás aplicaciones cuando Amarok no está oculto.</string>
-    <string name="in_app_update_failed">Hay una nueva versión disponible, pero la descarga falló. Por favor, actualice manualmente.</string>
     <string name="failed_to_open_doc_tree">No se ha podido abrir el selector de archivos del sistema</string>
     <string name="search">Buscar</string>
     <string name="notification_channel_name">Servicio de ocultación rápida</string>
@@ -64,7 +60,6 @@
     <string name="unhidden_toast">No oculto</string>
     <string name="hide_app_failed_admin_inactive">No se puede ocultar la aplicación: Proveedor DSM no activo.</string>
     <string name="manually_set_path">Elegir manualmente</string>
-    <string name="view_github_repo">Repositorio GitHub</string>
     <string name="more_settings">Más ajustes</string>
     <string name="show_debug_info">Información de depuración</string>
     <string name="debug_info_description">Muestra información para ayudar a solucionar problemas.</string>
@@ -80,18 +75,10 @@
     <string name="confirm">Confirmar</string>
     <string name="not_local_storage_description">Por favor, asegúrese de que es un archivo local y no virtual.</string>
     <string name="help">Ayuda</string>
-    <string name="check_update_on_start">Actualización automática</string>
-    <string name="check_update">Comprobar si hay actualizaciones</string>
     <string name="never">Nunca</string>
     <string name="path_duplicated">Carpeta oculta duplicada</string>
     <string name="no_apphider">Por favor selecciona el modo de ocultar aplicaciones en \"Más ajustes\".</string>
     <string name="root_not_ava">No se pudo conseguir acceso root.</string>
-    <string name="update_ava">Nueva versión disponible</string>
-    <string name="update_description">Amarok %s (%d) está disponible para su descarga e instalación.</string>
-    <string name="check_update_on_start_description">Comprueba si hay nuevas versiones al arrancar.</string>
-    <string name="check_update_description">Versión actual: %s</string>
-    <string name="update">Actualizar</string>
-    <string name="no_update_ava">Está ejecutando la versión más reciente.</string>
     <string name="shizuku_pre_v11">Versión de Shizuku no compatible: Pre-v11. Por favor, instale Shizuku v11 o posterior.</string>
     <string name="shizuku_permission_denied">Shizuku: Permiso denegado</string>
     <string name="apphider_not_ava_title">Servicio no disponible</string>
@@ -117,7 +104,6 @@
     <string name="obfuscate_filename">Ofuscar nombres de archivo</string>
     <string name="cancel">Cancelar</string>
     <string name="failed_to_open_doc_tree_description">¡Ups! Tu sistema no tiene un administrador de archivos predeterminado. Mantén presionado el botón \"Agregar carpeta oculta\" e ingresa la ruta manualmente.</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="alert_permission_request_message">El botón flotante necesita permiso para generar ventanas emergentes. Concede este permiso en el menú de configuración de Amarok.</string>
     <string name="quick_hide_notification_content">Tu privacidad no está oculta. Haz clic para ocultarla.</string>
     <string name="unlock">Desbloquear</string>
@@ -147,8 +133,6 @@
     <string name="language">Idioma</string>
     <string name="follow_system">(Seguimiento del sistema)</string>
     <string name="invalid_path">Ruta no válida.</string>
-    <string name="participate_translation">Participa en la traducción</string>
-    <string name="participate_translation_description">Ayúdanos a traducir Amarok a tu idioma.</string>
     <string name="performing_force_unhide">Tratando de desocultar. Por favor espera.</string>
     <string name="dynamic_color_description">Habilita el tema con el color dinámico.</string>
     <string name="enable_dynamic_color">Color dinámico</string>
@@ -157,7 +141,6 @@
     <string name="close_disguise_spotlight_tip">Mantén presionado el <font fgcolor="#FCCA3E"><b>Número del año</b></font> para acceder a Amarok.</string>
     <string name="spotlight_do_not_show_again">NO VOLVER A MOSTRAR</string>
     <string name="app_name_calendar">Calendario</string>
-    <string name="calendar_about">Calendario puro | por @koramA</string>
     <string name="filehider_nomedia_description">Simplemente añade .nomedia a las carpetas. No se requiere acceso root.</string>
     <string name="filehider_none_description">Desactiva la ocultación de los archivos.</string>
     <string name="filehider_chmod_description">Cambia los permisos de los archivos para hacerlos ilegibles. Se requiere acceso root. El procedimiento es inmediato.</string>
@@ -195,14 +178,6 @@
     <string name="invert_tile_color">Invertir el color del mosaico</string>
     <string name="invert_tile_color_description">De forma predeterminada, el icono de configuración rápida aparece activado cuando su privacidad está visible. Cambia esta opción para revertir el comportamiento.</string>
     <string name="confirm_with_countdown">Confirmar (%1$ds)</string>
-    <string name="update_channel">Actualizar canal</string>
-    <string name="update_channel_release">Lanzamientos estables</string>
-    <string name="update_channel_beta">Pre-lanzamientos beta</string>
-    <string name="update_available_title">Actualización Disponible</string>
-    <string name="update_available_message">La versión %s ahora está disponible para actualizar.</string>
-    <string name="view_on_github">Vista en GitHub</string>
-    <string name="checking_update">Comprobando actualizaciones…</string>
-    <string name="update_check_failed">Ha fallado al comprobar actualizaciones</string>
     <string name="display_root_apps">Exhibe apps relacionadas con root</string>
     <string name="disable_security_when_unhidden">Inhabilita seguridad cuando no esté ocultado</string>
     <string name="disable_security_when_unhidden_description">Inutiliza disfraz y bloqueo de aplicación cuando no oculto.</string>

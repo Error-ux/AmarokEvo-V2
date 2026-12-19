@@ -147,6 +147,10 @@ public class ProtectedMediaManager {
      */
     @NonNull
     public static synchronized File prepareOrResolveForPlayback(@NonNull Context context, @NonNull File file) {
+        if (ZipPreviewRegistry.isRegistered(file)) {
+            ZipPreviewRegistry.ensureExtracted(file);
+            return file;
+        }
         if (file.exists()) {
             return prepareForPlayback(context, file);
         }
@@ -358,6 +362,7 @@ public class ProtectedMediaManager {
     }
 
     public static void wipeZipPreviewCache(@NonNull Context context) {
+        ZipPreviewRegistry.clear();
         File previewDir = new File(context.getApplicationContext().getCacheDir(), "zip_preview");
         if (previewDir.exists()) {
             deleteRecursively(previewDir);

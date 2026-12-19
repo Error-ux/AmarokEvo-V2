@@ -39,7 +39,7 @@
         android:layout_marginTop="8dp"
         android:layout_marginBottom="16dp"
         android:gravity="center"
-        android:text="This immediately purges amarokEvo's vault folders, stealth schedules, and lock credentials."
+        android:text="This immediately purges AmarokEvo's vault folders, stealth schedules, and lock credentials."
         android:textAppearance="@style/TextAppearance.Amarok.BodyMedium"
         android:textColor="@color/midnight_on_surface_variant" />
 

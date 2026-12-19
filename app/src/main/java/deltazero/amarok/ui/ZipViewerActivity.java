@@ -40,9 +40,11 @@ import java.util.zip.ZipFile;
 
 import deltazero.amarok.AmarokActivity;
 import deltazero.amarok.R;
+import deltazero.amarok.mpvex.MpvPlayerActivity;
 import deltazero.amarok.utils.AppExecutors;
 import deltazero.amarok.utils.FileTreeHelper;
 import deltazero.amarok.utils.ProtectedMediaManager;
+import deltazero.amarok.utils.ZipPreviewRegistry;
 
 public class ZipViewerActivity extends AmarokActivity {
 
@@ -73,16 +75,7 @@ public class ZipViewerActivity extends AmarokActivity {
     @NonNull
     public static File resolveSafeZipDestination(@NonNull File destDir, @NonNull String entryName)
             throws IOException {
-        String destCanonical = destDir.getCanonicalPath();
-        File target = new File(destDir, entryName);
-        String targetCanonical = target.getCanonicalPath();
-        String requiredPrefix = destCanonical.endsWith(File.separator)
-                ? destCanonical
-                : destCanonical + File.separator;
-        if (!targetCanonical.equals(destCanonical) && !targetCanonical.startsWith(requiredPrefix)) {
-            throw new SecurityException("Blocked Zip-Slip path traversal entry: " + entryName);
-        }
-        return target;
+        return ZipPreviewRegistry.resolveSafeDestination(destDir, entryName);
     }
 
     public static class ZipItem {
@@ -199,73 +192,118 @@ public class ZipViewerActivity extends AmarokActivity {
         });
     }
 
+    public enum MediaCategory { VIDEO, AUDIO, IMAGE, TEXT, ZIP, OTHER }
+
+    private static MediaCategory categorizeEntry(@NonNull String entryName) {
+        String name = new File(entryName).getName();
+        if (FileTreeHelper.isVideoFile(name)) return MediaCategory.VIDEO;
+        if (FileTreeHelper.isAudioFile(name)) return MediaCategory.AUDIO;
+        if (FileTreeHelper.isImageFile(name)) return MediaCategory.IMAGE;
+        if (FileTreeHelper.isTextFile(name)) return MediaCategory.TEXT;
+        if (FileTreeHelper.isZipFile(name)) return MediaCategory.ZIP;
+        return MediaCategory.OTHER;
+    }
+
+    /**
+     * Collects all sibling entries of the same media category, registers them for lazy
+     * on-demand extraction, and returns the playlist plus start index.
+     */
+    public static int buildCategoryPlaylist(@NonNull File sourceZip,
+                                            @NonNull File previewDir,
+                                            @NonNull List<ZipItem> allEntries,
+                                            @NonNull ZipItem selected,
+                                            @NonNull MediaCategory category,
+                                            @NonNull ArrayList<String> outPaths,
+                                            @NonNull ArrayList<String> outTitles) {
+        int startIndex = 0;
+        for (ZipItem entry : allEntries) {
+            if (entry.isDirectory || categorizeEntry(entry.name) != category) continue;
+            try {
+                File dest = resolveSafeZipDestination(previewDir, entry.name);
+                ZipPreviewRegistry.register(dest, sourceZip, previewDir, entry.name);
+                if (Objects.equals(entry.name, selected.name)) {
+                    startIndex = outPaths.size();
+                }
+                outPaths.add(dest.getAbsolutePath());
+                outTitles.add(new File(entry.name).getName());
+            } catch (Exception e) {
+                Log.w(TAG, "Skipping unsafe archive entry: " + entry.name, e);
+            }
+        }
+        return startIndex;
+    }
+
     private void openZipEntry(ZipItem item) {
         if (item.isDirectory || zipFile == null) {
             Toast.makeText(this, "Folder: " + item.name, Toast.LENGTH_SHORT).show();
             return;
         }
 
+        final File currentZip = zipFile;
+        final List<ZipItem> snapshotEntries = new ArrayList<>(entriesList);
+        final MediaCategory category = categorizeEntry(item.name);
+
         loadingIndicator.setVisibility(View.VISIBLE);
 
         AppExecutors.io().execute(() -> {
-            File extractedFile = null;
-            try (ZipFile zf = new ZipFile(zipFile)) {
-                ZipEntry entry = zf.getEntry(item.name);
-                if (entry != null && !entry.isDirectory()) {
-                    File previewDir = new File(getCacheDir(), "zip_preview");
-                    if (!previewDir.exists() && !previewDir.mkdirs()) {
-                        throw new IOException("Failed creating preview directory");
-                    }
+            File previewDir = new File(getCacheDir(), "zip_preview");
+            File target = null;
+            ArrayList<String> siblingPaths = new ArrayList<>();
+            ArrayList<String> siblingTitles = new ArrayList<>();
+            int startIndex = 0;
 
-                    // Preserve sanitized relative path to prevent basename collisions across subdirectories
-                    extractedFile = resolveSafeZipDestination(previewDir, item.name);
-                    File parent = extractedFile.getParentFile();
-                    if (parent != null && !parent.exists() && !parent.mkdirs()) {
-                        throw new IOException("Failed creating entry parent directory");
-                    }
+            try {
+                if (!previewDir.exists() && !previewDir.mkdirs()) {
+                    throw new IOException("Failed creating preview directory");
+                }
+                File safeTarget = resolveSafeZipDestination(previewDir, item.name);
+                ZipPreviewRegistry.register(safeTarget, currentZip, previewDir, item.name);
+                if (ZipPreviewRegistry.ensureExtracted(safeTarget)) {
+                    target = safeTarget;
+                }
 
-                    try (InputStream is = zf.getInputStream(entry);
-                         FileOutputStream fos = new FileOutputStream(extractedFile)) {
-                        byte[] buffer = new byte[64 * 1024];
-                        int read;
-                        while ((read = is.read(buffer)) != -1) {
-                            fos.write(buffer, 0, read);
-                        }
-                    }
+                if (target != null && (category == MediaCategory.VIDEO
+                        || category == MediaCategory.AUDIO
+                        || category == MediaCategory.IMAGE
+                        || category == MediaCategory.TEXT)) {
+                    startIndex = buildCategoryPlaylist(
+                            currentZip, previewDir, snapshotEntries, item, category, siblingPaths, siblingTitles);
                 }
             } catch (Exception e) {
-                Log.e(TAG, "Failed to extract zip entry: " + item.name, e);
-                extractedFile = null;
+                Log.e(TAG, "Failed to open zip entry: " + item.name, e);
+                target = null;
             }
 
-            final File target = extractedFile;
+            final File finalTarget = target;
+            final int finalStartIndex = startIndex;
             AppExecutors.postToMain(() -> {
                 if (isFinishing() || isDestroyed()) return;
                 loadingIndicator.setVisibility(View.GONE);
 
-                if (target == null || !target.exists()) {
+                if (finalTarget == null || !finalTarget.exists()) {
                     Toast.makeText(ZipViewerActivity.this, "Failed to open entry", Toast.LENGTH_SHORT).show();
                     return;
                 }
 
-                String targetPath = target.getAbsolutePath();
-                String name = target.getName();
-                ArrayList<String> singleList = new ArrayList<>();
-                singleList.add(targetPath);
+                String targetPath = finalTarget.getAbsolutePath();
+                if (siblingPaths.isEmpty()) {
+                    siblingPaths.add(targetPath);
+                    siblingTitles.add(finalTarget.getName());
+                }
 
-                if (FileTreeHelper.isVideoFile(name)) {
-                    VideoPlayerActivity.start(ZipViewerActivity.this, singleList, 0, false);
-                } else if (FileTreeHelper.isAudioFile(name)) {
-                    VideoPlayerActivity.start(ZipViewerActivity.this, singleList, 0, true);
-                } else if (FileTreeHelper.isImageFile(name)) {
-                    ImageViewerActivity.start(ZipViewerActivity.this, singleList, 0);
-                } else if (FileTreeHelper.isTextFile(name)) {
-                    TextViewerActivity.start(ZipViewerActivity.this, singleList, 0);
-                } else if (FileTreeHelper.isZipFile(name)) {
+                if (category == MediaCategory.VIDEO) {
+                    MpvPlayerActivity.start(ZipViewerActivity.this, siblingPaths, siblingTitles, finalStartIndex, false);
+                } else if (category == MediaCategory.AUDIO) {
+                    MpvPlayerActivity.start(ZipViewerActivity.this, siblingPaths, siblingTitles, finalStartIndex, true);
+                } else if (category == MediaCategory.IMAGE) {
+                    ImageViewerActivity.start(ZipViewerActivity.this, siblingPaths, finalStartIndex);
+                } else if (category == MediaCategory.TEXT) {
+                    TextViewerActivity.start(ZipViewerActivity.this, siblingPaths, finalStartIndex);
+                } else if (category == MediaCategory.ZIP) {
                     ZipViewerActivity.start(ZipViewerActivity.this, targetPath);
                 } else {
                     try {
-                        Uri uri = FileTreeHelper.getFileUri(ZipViewerActivity.this, target);
+                        Uri uri = FileTreeHelper.getFileUri(ZipViewerActivity.this, finalTarget);
                         Intent intent = new Intent(Intent.ACTION_VIEW);
                         intent.setDataAndType(uri, "*/*");
                         intent.addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION | Intent.FLAG_ACTIVITY_NEW_TASK);

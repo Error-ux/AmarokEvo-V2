@@ -399,7 +399,7 @@ public class TextViewerActivity extends AmarokActivity {
     private void copyTextToClipboard() {
         if (rawContent.isEmpty()) return;
         ClipboardManager clipboard = (ClipboardManager) getSystemService(Context.CLIPBOARD_SERVICE);
-        ClipData clip = ClipData.newPlainText("Amarok Text", rawContent);
+        ClipData clip = ClipData.newPlainText("AmarokEvo Text", rawContent);
         if (clipboard != null) {
             clipboard.setPrimaryClip(clip);
             Toast.makeText(this, "Text copied to clipboard", Toast.LENGTH_SHORT).show();

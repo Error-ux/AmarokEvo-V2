@@ -32,14 +32,8 @@
 \n<u>\'%2$s\'</u></string>
     <string name="no_apphider">請在\"更多設定\"中選擇工作模式。</string>
     <string name="root_not_ava">無法取得root權限。</string>
-    <string name="check_update">檢查更新</string>
-    <string name="check_update_description">目前版本: Amarok %s</string>
-    <string name="update_ava">有可用更新</string>
-    <string name="update_description">發現新版本: Amarok %s (%d)。</string>
-    <string name="no_update_ava">無可用更新。</string>
     <string name="manually_set_path">手動設定隱藏路徑</string>
     <string name="manually_set_path_description">注意：手動輸入路徑將跳過可用性偵測。請確保您輸入的位置存在且有權存取。</string>
-    <string name="view_github_repo">Github 倉庫</string>
     <string name="shizuku_pre_v11">Shizuku 版本過低: 請升級您的 Shizuku 到至少 v11。</string>
     <string name="shizuku_not_working">Shizuku 服務不可用。請在您的設備上安裝 Shizuku 或 Sui。</string>
     <string name="shizuku_hidden_api_error">隱藏應用程式失敗: 無法取得 IPackageManager 介面。</string>
@@ -62,10 +56,7 @@
     <string name="obfuscate_text_file">文字文檔完全混淆</string>
     <string name="obfuscate_text_file_description">由於僅混淆文件頭對文字檔案無效，啟用此選項將對文字檔案進行完全混淆。會影響隱藏速度。</string>
     <string name="obfuscate_text_file_description_enhanced">不建議使用。增強版本的混淆文字文件，對許多疑似文字的文件也進行混淆。可能明顯減慢隱藏速度。</string>
-    <string name="join_developer_channel">Telegram 群組</string>
     <string name="processing">運行中…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="alert_permission_denied">懸浮窗權限取得失敗。</string>
     <string name="alert_permission_request_title">懸浮窗權限請求</string>
     <string name="alert_permission_request_message">需要懸浮窗權限。請在設定中找到 Amarok 並授予其權限。</string>
@@ -106,12 +97,10 @@
     <string name="language">語言</string>
     <string name="follow_system">（跟隨系統）</string>
     <string name="invalid_path">無效路徑。</string>
-    <string name="participate_translation_description">幫我們翻譯 Amarok。</string>
     <string name="enable_dynamic_color">動態取色</string>
     <string name="dynamic_color_description">啟用動態取色主題。</string>
     <string name="app_name_calendar">日曆</string>
     <string name="disguise">應用偽裝</string>
-    <string name="calendar_about">極簡日曆 | by @koramA</string>
     <string name="spotlight_do_not_show_again">不再提示</string>
     <string name="filehider_not_ava_title">無效的文件隱藏器</string>
     <string name="filehider_none">停用</string>
@@ -159,9 +148,6 @@
     <string name="remove_hide_path_description">確認將 \'%s\' 從文件隱藏清單中移除？</string>
     <string name="confirm">確定</string>
     <string name="not_local_storage">不支援此資料夾</string>
-    <string name="check_update_on_start">自動更新</string>
-    <string name="check_update_on_start_description">啟動時檢查更新。</string>
-    <string name="update">更新</string>
     <string name="never">不再提示</string>
     <string name="shizuku_permission_denied">Shizuku: 權限請求被拒絕</string>
     <string name="shizuku_service_not_running">Shizuku 服務未運作。</string>
@@ -172,10 +158,8 @@
     <string name="filename_only">僅混淆檔案名稱</string>
     <string name="option_unava_when_hidden">請先取消隱藏以變更此設定。</string>
     <string name="obfuscate_filename_description">混淆檔案名稱以及檔案後綴使檔案無法打開，但若指定開啟方式後仍可開啟。此為檔案隱藏的基礎功能，無法停用。</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="quick_hide_notification_content">您的隱私未隱藏。點擊進行隱藏。</string>
     <string name="workmode">工作模式</string>
-    <string name="in_app_update_failed">新更新可用但自動更新失敗。請手動更新。</string>
     <string name="unlock">解鎖</string>
     <string name="password_incorrect">密碼錯誤。</string>
     <string name="biometric_auth">生物驗證</string>
@@ -183,7 +167,6 @@
     <string name="force_unhide_confirm_msg">嘗試恢復所有隱藏的文件與應用？
 \n
 \n<b>警告：</b>此功能可能導致檔案損壞。請僅在無法正常取消隱藏時使用。</string>
-    <string name="participate_translation">參與翻譯</string>
     <string name="disguise_description">將 Amarok 偽裝成日曆應用。</string>
     <string name="close_disguise_spotlight_tip">長按<font fgcolor="#FCCA3E"><b>年份數字</b></font>進入 Amarok。</string>
     <string name="filehider_obfuscate_description">透過混淆檔案名稱和檔案簽名隱藏。不需要 Root。處理可能需要一些時間。</string>

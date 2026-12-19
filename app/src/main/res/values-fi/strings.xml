@@ -35,17 +35,8 @@
     <string name="path_duplicated_description"><u>%1$s</u>\n\nsisältää\n\n<u>%2$s</u></string>
     <string name="no_apphider">Valitse sovellusten piilotustila kohdasta \"Lisää asetuksia\".</string>
     <string name="root_not_ava">Root-käyttäjän oikeuksia ei voitu saada.</string>
-    <string name="check_update_on_start">Automaattinen päivittäminen</string>
-    <string name="check_update_on_start_description">Tarkista uusien Amarok-versioden varalta avatessasi sovellusta.</string>
-    <string name="check_update">arkista päivityksen varalta</string>
-    <string name="check_update_description">Nykyinen versio: %s</string>
-    <string name="update_ava">Uusi versio saatavilla</string>
-    <string name="update_description">Amarok %s (%d) on saatavilla ladattavaksi ja asennettavaksi.</string>
-    <string name="update">Päivitä</string>
     <string name="never">Ei koskaan</string>
-    <string name="no_update_ava">Käytössäsi on uusin versio.</string>
     <string name="manually_set_path">Poimi käsin</string>
-    <string name="view_github_repo">GitHub-tietovarasto</string>
     <string name="shizuku_pre_v11">Ei-tuettu Shizuku-versio: v11:n edeltävä. Asenna Shizuku v11 tai uudempi.</string>
     <string name="shizuku_permission_denied">Shizuku: Lupa evätty</string>
     <string name="shizuku_not_working">Shizuku: Palvelu ei saatavilla. Oletko asentanut Shizuku/Suin laitteellesi?</string>
@@ -82,7 +73,6 @@
     <string name="obfuscate_file_header">Peitä tiedostojen ylätunnisteet</string>
     <string name="obfuscate_text_file">Peitä tekstitiedostot täysin</string>
     <string name="filename_and_header">Tiedostonnimi + ylätunniste</string>
-    <string name="join_developer_channel">Telegram-ryhmä</string>
     <string name="security">Suojaus</string>
     <string name="panic_button">Paniikkipainike</string>
     <string name="search">Haku</string>

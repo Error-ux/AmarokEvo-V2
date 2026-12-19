@@ -169,7 +169,7 @@ public class SecurityAuthActivity extends AppCompatActivity {
             pinKeypad.setVisibility(View.VISIBLE);
             hexPatternView.setVisibility(View.GONE);
             btnPatternBio.setVisibility(View.GONE);
-            tvTitle.setText("Unlock amarokEvo");
+            tvTitle.setText("Unlock AmarokEvo");
             tvSubtitle.setText("Enter your 6-digit PIN");
             tvSubtitle.setTextColor(getColor(R.color.midnight_on_surface_variant));
         }

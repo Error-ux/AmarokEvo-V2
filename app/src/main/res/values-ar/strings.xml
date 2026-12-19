@@ -22,7 +22,6 @@
     <string name="quick_hide_notification_title">الخصوصية ليست مخفية</string>
     <string name="apphider_shizuku">وضع Shizuku (Sui)</string>
     <string name="notification_permission_request_title">إذن الإخطار مطلوب</string>
-    <string name="update_ava">نسخة جديدة متاحة</string>
     <string name="no_apphider">يرجى تحديد وضع إخفاء التطبيق في \"المزيد من الإعدادات\".</string>
     <string name="not_local_storage">دليل غير مدعوم</string>
     <string name="filter">فلتر</string>
@@ -56,7 +55,6 @@
     <string name="app_lock_description">طلب كلمة مرور للوصول إلى Amarok.</string>
     <string name="dhizuku_permission_denied">Dhizuku: تم رفض الإذن</string>
     <string name="misc">متفرقات.</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="close_disguise_spotlight_tip">اضغط لفترة طويلة على <font fgcolor="#FCCA3E"> <b>رقم السنة</b></font> للوصول إلى Amarok.</string>
     <string name="shizuku_service_not_running">Shizuku: الخدمة لا تعمل.</string>
     <string name="panic_button_description">يعرض زرًا عائمًا لإخفاء التطبيقات والملفات بسرعة في حالات الطوارئ. يظهر هذا الزر فوق جميع التطبيقات الأخرى عندما يكون Amarok غير مخفي.</string>
@@ -69,15 +67,11 @@
     <string name="dhizuku_pre_v5">Dhizuku: إصدار Dhizuku غير مدعوم. يرجى تحديث Dhizuku إلى الإصدار 5 أو أعلى.</string>
     <string name="filename_only">أسماء الملفات فقط</string>
     <string name="more_settings">المزيد من الإعدادات</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
-    <string name="join_developer_channel">مجموعة Telegram</string>
     <string name="current_mode">الوضع الحالي: %s</string>
-    <string name="update">تحديث</string>
     <string name="notification">الاشعارات</string>
     <string name="confirm_password">تأكيد كلمة المرور</string>
     <string name="obfuscate_text_file_enhanced">تشويش الملفات النصية بالكامل - محسن</string>
     <string name="invalid_action">تم استلام نية او نشاط غير صالحة: %s</string>
-    <string name="check_update_on_start">التحديث تلقائياً</string>
     <string name="force_unhide_confirm_msg">محاولة لاستعادة كل شيء؟
 \n
 \n<b>تحذير: </b> قد يؤدي هذا الخيار إلى إتلاف ملفاتك. استخدمه فقط عندما تواجه مشكلة ولا يمكنك أداء وظيفة \"الإظهار\" بشكل طبيعي.</string>
@@ -88,7 +82,6 @@
     <string name="help">المساعدة</string>
     <string name="unlock_required">إلغاء القفل مطلوب</string>
     <string name="biometric_auth">المصادقة الحيوية</string>
-    <string name="check_update_on_start_description">تحقق من وجود إصدارات جديدة عند بدء التشغيل.</string>
     <string name="invalid_path">مسار غير صالح.</string>
     <string name="analytics_description">إرسال تقارير الأعطال المجهولة إلى المطورين لتحليلها.</string>
     <string name="option_unava_when_hidden">الخيارات غير متوفرة في وضع الإخفاء.</string>
@@ -117,18 +110,15 @@
     <string name="not_local_storage_description">يرجى التأكد من أنه ملف محلي وليس ملف افتراضي.</string>
     <string name="force_unhide_description">حاول استعادة كل شيء. استخدم هذا الخيار فقط عندما تواجه مشاكل.</string>
     <string name="path_duplicated">تكرار المجلد المخفي</string>
-    <string name="no_update_ava">أنت تقوم بتشغيل أحدث إصدار.</string>
     <string name="notification_permission_request_message">خدمة الإخفاء السريع تحتاج إلى إذن الإشعارات لتعمل بشكل صحيح.</string>
     <string name="confirm">تأكيد</string>
     <string name="follow_system">(اتبع النظام)</string>
     <string name="apphider_dhizuku">وضع Dhizuku</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
     <string name="password_incorrect">كلمة المرور غير صحيحة.</string>
     <string name="language">اللغة</string>
     <string name="alert_permission_request_message">الزر العائم يحتاج إلى إذن لإنشاء نوافذ منبثقة. يرجى منح هذا الإذن في قائمة الإعدادات تحت قسم Amarok.</string>
     <string name="search">البحث</string>
     <string name="failed_to_open_doc_tree_description">عذرًا! نظامك يفتقر إلى مدير ملفات افتراضي. يرجى الضغط مطولًا على زر \"إضافة مجلد مخفي\" وإدخال المسار يدويًا.</string>
-    <string name="participate_translation">المشاركة في الترجمة</string>
     <string name="enable_analytics">تحليلات مجهولة المصدر</string>
     <string name="force_unhide">فرض الإظهار</string>
     <string name="apphider_dhizuku_description">إخفاء التطبيقات باستخدام Dhizuku.\nحلٌّ عصريٌّ ومُحسَّنٌ لإخفاء التطبيقات على الأجهزة غير المُجذَّرة. يتطلب الأمر تثبيت تطبيق Dhizuku وتفعيله.</string>
@@ -136,28 +126,21 @@
     <string name="password_length_error">يجب أن تكون كلمة المرور بين 3 و 15 حرفا.</string>
     <string name="usage_description">فتح مركز المساعدة.</string>
     <string name="never">أبداً</string>
-    <string name="in_app_update_failed">الإصدار الجديد متاح، ولكن فشل التنزيل. يرجى التحديث يدويا.</string>
-    <string name="participate_translation_description">ساعدنا في ترجمة \t  إلى لغتك.</string>
     <string name="password_mismatch_error">كلمات المرور غير متطابقة.</string>
-    <string name="check_update_description">الإصدار الحالي: %s</string>
     <string name="apphider_not_ava_title">الخدمة غير متوفرة</string>
     <string name="disguise_description">تمويه Amarok كتطبيق تقويم.</string>
     <string name="security">الأمن</string>
     <string name="apphider_dsm">وضع DSM</string>
     <string name="app_lock">قفل التطبيق</string>
     <string name="obfuscate_text_file_description_enhanced">غير موصى به. إصدار محسن من \"تمويه كامل للملفات النصية\". استخدم هذا الخيار فقط إذا أثبتت الطريقة القياسية عدم فعاليتها. يؤدي بشكل كبير إلى إبطاء عملية الإخفاء.</string>
-    <string name="check_update">تحقق من وجود تحديث</string>
     <string name="remove_hide_path">إزالة المجلد المخفي؟</string>
     <string name="obfuscate_text_file_description">تمويه رؤوس الملفات ليس له تأثير على الملفات النصية. تمكين هذه الوظيفة سيؤدي إلى تمويه كامل للملفات النصية.</string>
     <string name="remove_hide_path_description">إزالة المجلد \'%s\' من القائمة المخفية؟</string>
     <string name="switch_app_hider">تبديل وضع إخفاء التطبيق</string>
     <string name="panic_button">زر الذعر</string>
-    <string name="update_description">Amarok %s (%d) متاح للتنزيل والتثبيت.</string>
-    <string name="calendar_about">التقويم النقي | بواسطة @koramA</string>
     <string name="display_system_apps">عرض تطبيقات النظام</string>
     <string name="enable_dynamic_color">لون ديناميكي</string>
     <string name="invalid_dsm_provider">DSM: موفر DSM غير صالح. هل قمت بتثبيت وتفعيل موفر DSM على جهازك؟</string>
-    <string name="view_github_repo">مستودع Github</string>
     <string name="filehider_nomedia_description">يضيف ببساطة .nomedia إلى المجلدات. لا يتطلب الوصول إلى الجذر.</string>
     <string name="filehider_none_description">تعطيل إخفاء الملفات.</string>
     <string name="filehider_chmod_description">تغيير أذونات الملفات لجعلها غير قابلة للقراءة. يتطلب صلاحيات الجذر. الإجراء فوري.</string>
@@ -196,21 +179,13 @@
     <string name="invert_tile_color_description">افتراضيًا، يظهر مربع الإعدادات السريعة نشطًا عندما تكون خصوصيتك مرئية. قم بتبديل هذا الخيار لعكس السلوك.</string>
     <string name="warning_system_apps">قد يؤدي إخفاء تطبيقات النظام إلى حدوث حلقة إعادة تشغيل للنظام. يرجى توخي الحذر عند إخفاء تطبيقات النظام.</string>
     <string name="display_root_apps">عرض التطبيقات المتعلقة بالجذر</string>
-    <string name="warning_root_apps">Amarok ليس مصممًا لإخفاء التطبيقات المتعلقة بالروت. قد يؤدي إلى فقدان صلاحيات الروت. يُفضل استخدام Dr-TSNG/Hide-My-Applist بدلاً من ذلك.</string>
+    <string name="warning_root_apps">Amarok ليس مصممًا لإخفاء التطبيقات المتعلقة بالروت. قد يؤدي إلى فقدان صلاحيات الروت. يُفضل استخدام Hide-My-Applist بدلاً من ذلك.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: فشل في المنح `DELEGATION_PACKAGE_ACCESS`. يرجى محاولة إعادة تنشيط Dhizuku.</string>
     <string name="disable_security_when_unhidden">تعطيل الحماية عند الإظهار</string>
     <string name="disable_security_when_unhidden_description">تعطيل التنكر وقفل التطبيق عند عدم الإخفاء.</string>
     <string name="disable_only_with_xhide">تعطيل التطبيقات فقط</string>
     <string name="disable_only_with_xhide_description">قم فقط بتعطيل التطبيقات ودَع XHide يتولى الإخفاء بشكل حصري. قد يقلل ذلك من التباطؤ أثناء عملية الإخفاء.</string>
     <string name="confirm_with_countdown">يتأكد (%1$ds)</string>
-    <string name="update_channel">تحديث القناة</string>
-    <string name="update_channel_release">‎إصدارات مستقرة</string>
-    <string name="update_channel_beta">إصدارات تجريبية أولية</string>
-    <string name="update_available_title">يتوفر تحديث</string>
-    <string name="update_available_message">الإصدار %s متاح الان للتحديث.</string>
-    <string name="view_on_github">عرض على GitHub</string>
-    <string name="checking_update">جارٍ التحقق من وجود تحديثات…</string>
-    <string name="update_check_failed">فشل التحقق من وجود تحديثات</string>
     <string name="hide_from_recents">إخفاء من آخر الأخبار</string>
     <string name="hide_from_recents_description">قم بإخفاء تطبيق Amarok من قائمة التطبيقات الحديثة.</string>
 </resources>

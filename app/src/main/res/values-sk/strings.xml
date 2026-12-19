@@ -12,7 +12,6 @@
     <string name="quick_hide_notification_title">Súkromie nie je skryté</string>
     <string name="apphider_shizuku">Režim Shizuku (Sui)</string>
     <string name="notification_permission_request_title">Vyžaduje sa povolenie na oznámenie</string>
-    <string name="update_ava">K dispozícii je nová verzia</string>
     <string name="no_apphider">V časti \"Ďalšie nastavenia\" vyberte režim skrývania aplikácií.</string>
     <string name="not_local_storage">Nepodporovaný adresár</string>
     <string name="filter">Filter</string>
@@ -51,7 +50,6 @@
     <string name="filehider_chmod_description">Zmení oprávnenia k súborom tak, aby boli nečitateľné. Vyžaduje sa root prístup. Proces je okamžitý.</string>
     <string name="dhizuku_permission_denied">Dhizuku: Povolenie zamietnuté</string>
     <string name="misc">Rôzne.</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="close_disguise_spotlight_tip">Dlho stlačte tlačidlo <font fgcolor="#FCCA3E"><b>Číslo roku</b></font>na prístup do aplikácie Amarok.</string>
     <string name="shizuku_service_not_running">Shizuku: Služba nie je spustená.</string>
     <string name="panic_button_description">Zobrazí plávajúce tlačidlo pre rýchle skrytie aplikácií a súborov v núdzovej situácii. Toto tlačidlo sa zobrazí nad všetkými ostatnými aplikáciami, keď je Amarok odkrytý.</string>
@@ -64,16 +62,12 @@
     <string name="dhizuku_pre_v5">Dhizuku: Nepodporovaná verzia Dhizuku. Aktualizujte Dhizuku na verziu 5 alebo vyššiu.</string>
     <string name="filename_only">Len názvy súborov</string>
     <string name="more_settings">Viac nastavení</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
-    <string name="join_developer_channel">Telegramová skupina</string>
     <string name="current_mode">Aktuálny režim: %s</string>
     <string name="filehider_obfuscate_description">Zakrývanie názvov súborov a podpisov súborov. Nie je potrebný prístup root. Spracovanie môže trvať určitý čas.</string>
-    <string name="update">Aktualizácia</string>
     <string name="notification">Oznámenie</string>
     <string name="confirm_password">Potvrdenie hesla</string>
     <string name="obfuscate_text_file_enhanced">Plne zakrývať textové súbory - Vylepšené</string>
     <string name="invalid_action">Prijatý neplatný zámer: %s</string>
-    <string name="check_update_on_start">Automatické aktualizácie</string>
     <string name="force_unhide_confirm_msg">Pokúsiť sa všetko obnoviť\?
 \n
 \n<b>UPOZORNENIE: </b>Táto možnosť môže poškodiť vaše súbory. Použite ju len vtedy, keď sa vyskytnú problémy a nemôžete funkciu \"unhide\" vykonať normálne.</string>
@@ -85,7 +79,6 @@
     <string name="unlock_required">Potrebné odomknutie</string>
     <string name="biometric_auth">Biometrické overovanie</string>
     <string name="filehider_nomedia">NoMedia Mode (Režim bez médií)</string>
-    <string name="check_update_on_start_description">Pri spustení skontrolovať, či nie sú k dispozícii nové verzie.</string>
     <string name="invalid_path">Nesprávna cesta.</string>
     <string name="analytics_description">Odoslanie anonymných hlásení o zlyhaní vývojárom na analýzu.</string>
     <string name="ok">OK</string>
@@ -130,18 +123,15 @@
     <string name="filehider_obfuscate">Režim zakrytia</string>
     <string name="force_unhide_description">Pokúste sa všetko obnoviť. Túto možnosť použite len vtedy, keď sa vyskytnú problémy.</string>
     <string name="path_duplicated">Skrytý priečinok Loop</string>
-    <string name="no_update_ava">Používate najnovšiu verziu.</string>
     <string name="notification_permission_request_message">Služba QuickHide potrebuje na svoju činnosť povolenie pre oznamovanie.</string>
     <string name="confirm">Potvrdiť</string>
     <string name="follow_system">(Sledovanie systému)</string>
     <string name="apphider_dhizuku">Režim Dhizuku</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
     <string name="password_incorrect">Nesprávne heslo.</string>
     <string name="language">Jazyk</string>
     <string name="alert_permission_request_message">Plávajúce tlačidlo potrebuje povolenie na vytváranie vyskakovacích okien. Toto povolenie udeľte v ponuke nastavení v časti Amarok.</string>
     <string name="search">Vyhľadávanie</string>
     <string name="failed_to_open_doc_tree_description">Ups! Váš systém nemá predvoleného správcu súborov. Dlho stlačte tlačidlo \"Pridať skrytý priečinok\" a ručne zadajte cestu.</string>
-    <string name="participate_translation">Podieľať sa na preklade</string>
     <string name="enable_analytics">Anonymné analýzy</string>
     <string name="force_unhide">Vynútiť odtajnenie</string>
     <string name="apphider_dhizuku_description">Skrývanie aplikácií pomocou Dhizuku. \nModerné a vylepšené riešenie na skrývanie aplikácií na zariadeniach bez koreňového systému. Vyžaduje sa inštalácia a aktivácia aplikácie Dhizuku.</string>
@@ -150,11 +140,8 @@
     <string name="filehider_not_ava_title">Skrývanie súborov nie je k dispozícii</string>
     <string name="usage_description">Otvorte centrum pomoci.</string>
     <string name="never">Nikdy</string>
-    <string name="in_app_update_failed">Nová verzia je k dispozícii, ale stiahnutie sa nepodarilo. Aktualizujte ju manuálne.</string>
-    <string name="participate_translation_description">Pomôžte nám preložiť Amarok do vášho jazyka.</string>
     <string name="password_mismatch_error">Heslá sa nezhodujú.</string>
     <string name="set_hide_apps">Nastavenie skrytých aplikácií</string>
-    <string name="check_update_description">Aktuálna verzia: %s</string>
     <string name="apphider_not_ava_title">Služba nie je k dispozícii</string>
     <string name="disguise_description">Zamaskuje Amarok za aplikáciu kalendára.</string>
     <string name="security">Zabezpečenie</string>
@@ -162,19 +149,15 @@
     <string name="apphider_dsm">Režim DSM</string>
     <string name="app_lock">Zámok aplikácie</string>
     <string name="obfuscate_text_file_description_enhanced">Neodporúča sa. Rozšírená verzia „Úplne zamaskovať textové súbory“. Túto možnosť použite len vtedy, ak sa štandardná metóda ukáže ako neúčinná. Výrazne spomaľuje proces skrývania.</string>
-    <string name="check_update">Skontrolujte, či je k dispozícii aktualizácia</string>
     <string name="remove_hide_path">Odstrániť skrytý priečinok\?</string>
     <string name="obfuscate_text_file_description">Zamaskovanie hlavičiek súborov nemá žiadny vplyv na textové súbory. Ak zapnete túto funkciu, textové súbory budú úplne zamaskované.</string>
     <string name="remove_hide_path_description">Odstrániť priečinok \'%s\' zo skrytého zoznamu?</string>
     <string name="switch_app_hider">Prepnutie režimu skrývania aplikácií</string>
     <string name="panic_button">Tlačidlo paniky</string>
-    <string name="update_description">Amarok %s (%d) je k dispozícii na stiahnutie a inštaláciu.</string>
-    <string name="calendar_about">Čistý kalendár | od @koramA</string>
     <string name="display_system_apps">Zobraziť systémové aplikácie</string>
     <string name="filehider_chmod">Režim Chmod</string>
     <string name="enable_dynamic_color">Dynamická farba</string>
     <string name="invalid_dsm_provider">DSM: Neplatný poskytovateľ DSM. Nainštalovali ste a aktivovali ste poskytovateľa DSM vo vašom zariadení?</string>
-    <string name="view_github_repo">Repozitár GitHub</string>
     <string name="appearance">Personalizácia</string>
     <string name="auto_hide">Automaticky skrývať</string>
     <string name="auto_hide_description">Po vypnutí obrazovky sa automaticky skryje.</string>
@@ -196,21 +179,13 @@
     <string name="apphider_not_activated_msg">Aktiváciou režimu skrývania aplikácií túto funkciu povolíte.</string>
     <string name="display_root_apps">Zobraziť root aplikácie</string>
     <string name="warning_system_apps">Skrytie systémových aplikácií môže spôsobiť štartovaciu slučku systému. Pri skrývaní systémových aplikácií buďte opatrní.</string>
-    <string name="warning_root_apps">Amarok nie je určený na skrývanie aplikácií súvisiacich s rootom. Môže spôsobiť stratu prístupu root. Zvážte radšej použitie Dr-TSNG/Hide-My-Applist.</string>
+    <string name="warning_root_apps">Amarok nie je určený na skrývanie aplikácií súvisiacich s rootom. Môže spôsobiť stratu prístupu root. Zvážte radšej použitie Hide-My-Applist.</string>
     <string name="disable_only_with_xhide">Zakázať iba aplikácie</string>
     <string name="disable_security_when_unhidden_description">Zakázať maskovanie a uzamknutie aplikácie, keď nie je skrytá.</string>
     <string name="disable_security_when_unhidden">Vypnúť zabezpečenie, keď ste neskrytý</string>
     <string name="disable_only_with_xhide_description">Zakáže iba aplikácie a nechá XHide, aby sa postaral výlučne o skrývanie. Môže sa znížiť oneskorenie počas skrývania.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: Nepodarilo sa udeliť `DELEGATION_PACKAGE_ACCESS`. Skúste prosím znovu aktivovať Dhizuku.</string>
     <string name="confirm_with_countdown">Potvrdiť (%1$ds)</string>
-    <string name="update_channel">Aktualizovať kanál</string>
-    <string name="update_channel_release">Stabilné verzie</string>
-    <string name="update_channel_beta">Predbežné verzie beta</string>
-    <string name="update_available_title">Aktualizácia je k dispozícii</string>
-    <string name="update_available_message">Verzia %s je teraz k dispozícii na aktualizáciu.</string>
-    <string name="view_on_github">Pozrieť na GitHub</string>
-    <string name="checking_update">Skontrolovať aktualizácie…</string>
-    <string name="update_check_failed">Nepodarilo sa skontrolovať aktualizácie</string>
     <string name="hide_from_recents">Skryť z nedávnych</string>
     <string name="hide_from_recents_description">Skryť Amarok z obrazovky nedávno použitých aplikácií.</string>
 </resources>

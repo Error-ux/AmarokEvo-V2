@@ -47,12 +47,7 @@
 \n<u>\'%2$s\'</u></string>
     <string name="no_apphider">Válaszd ki az alkalmazás elrejtési módot a \"További beállítások\" menüben.</string>
     <string name="root_not_ava">Root hozzáférés nem sikerült.</string>
-    <string name="check_update_on_start">Automata frissítés</string>
-    <string name="check_update_on_start_description">Az alkalmazás megnyitásakor ellenőrizze az új Amarok verziók meglétét.</string>
-    <string name="update_ava">Új verzió elérhető</string>
-    <string name="update_description">Amarok %s (%d) letölthető és telepíthető.</string>
     <string name="never">Soha</string>
-    <string name="no_update_ava">A legújabb verzió fut.</string>
     <string name="manually_set_path">Manuális kiválasztás</string>
     <string name="shizuku_permission_denied">Shizuku: Engedély megtagadva</string>
     <string name="shizuku_not_working">Shizuku: A szolgáltatás nem elérhető. Telepítette a Shizuku/Sui-t a készülékére?</string>
@@ -74,11 +69,9 @@
     <string name="obfuscate_text_file_description">A fejlécek elfedése nincs hatással a szöveges fájlokra. A funkció engedélyezése teljes mértékben elfedi a szöveges fájlokat. Ez némileg lelassítja a rejtési folyamatot.</string>
     <string name="obfuscate_text_file_enhanced">Szövegfájlok teljes elfedése - Továbbfejlesztett</string>
     <string name="obfuscate_text_file_description_enhanced">Nem ajánlott. A \"Szövegfájlok teljes elfedése\" továbbfejlesztett változata. Csak akkor használja ezt az opciót, ha a másik módszer hatástalannak bizonyul. Jelentősen lelassítja a rejtési folyamatot.</string>
-    <string name="join_developer_channel">Telegram csoport</string>
     <string name="alert_permission_request_message">A lebegő gombhoz engedélyre van szükség a felugró ablakok létrehozásához. Kérjük, add meg az Anaroknak a hozzáférést a beállításoknál.</string>
     <string name="workmode">Munkamód</string>
     <string name="security">Biztonság</string>
-    <string name="in_app_update_failed">Új verzió elérhető, de nem sikerült letölteni. Kérjük, frissíts manuálisan.</string>
     <string name="failed_to_open_doc_tree">Nem tudta megnyitni a rendszer fájlválasztót</string>
     <string name="search">Keresés</string>
     <string name="notification_channel_name">Gyorsrejtés szolgáltatás</string>
@@ -102,16 +95,11 @@
     <string name="filter">Szűrő</string>
     <string name="language">Nyelv</string>
     <string name="follow_system">(Rendszer követése)</string>
-    <string name="participate_translation_description">Segítsen nekünk lefordítani az Amarokot a nyelvére.</string>
     <string name="dynamic_color_description">Dinamikus színvilág engedélyezése.</string>
     <string name="unhide">Felfedés</string>
     <string name="visible_status">Látható</string>
     <string name="confirm">Megerősítés</string>
-    <string name="check_update">Frissítés keresése</string>
-    <string name="check_update_description">Jelenlegi verzió: %s</string>
-    <string name="update">Frissítés</string>
     <string name="manually_set_path_description">Vigyázat! Győződjön meg róla, hogy a manuálisan kiválasztott fájl valóban létezik, mivel ez nem kerül hitelesítésre.</string>
-    <string name="view_github_repo">GitHub tároló</string>
     <string name="shizuku_pre_v11">Nem támogatott Shizuku verzió: V11 előtti. Kérjük, telepítse a Shizuku v11 vagy újabb verzióját.</string>
     <string name="shizuku_hidden_api_error">Nem lehetett elrejteni az alkalmazást: Nem lehet elérni az IPackageManager API-t.</string>
     <string name="dsm_permission_denied">DSM: Engedély megtagadva</string>
@@ -121,9 +109,6 @@
     <string name="obfuscate_filename_description">A fájlnevet ember által olvashatatlanná teszi. A fájlrejtés alapvető funkciója, ami nem kapcsolható ki.</string>
     <string name="obfuscate_file_header_description">A fejlécben lévő fájlaláírás elfedése, hogy a fájl sérültnek látsszon. Megakadályozza, hogy a fájlt a \"Nyitás ezzel\" manuálisan megnyissák, de lassíthatja a fájlrejtés folyamatát.</string>
     <string name="processing">Feldolgozás…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="alert_permission_denied">Más alkalmazások feletti megjelenítés engedély megtagadva.</string>
     <string name="alert_permission_request_title">Engedély szükséges a felugró ablakok létrehozásához</string>
     <string name="misc">Egyéb</string>
@@ -148,11 +133,9 @@
     <string name="display_system_apps">Rendszeralkalmazások megjelenítése</string>
     <string name="invalid_path">Érvénytelen elérési út.</string>
     <string name="apphider_not_ava">Alkalmazás-elrejtés nem elérhető. Ellenőrizd a \"További beállítások\" → \"Alkalmazáselrejtési mód\" lehetőséget.</string>
-    <string name="participate_translation">Vegyen részt a fordításban</string>
     <string name="app_name_calendar">Naptár</string>
     <string name="disguise">Alkalmazás álcázása</string>
     <string name="disguise_description">Az Amarokot naptár alkalmazásnak álcázza.</string>
-    <string name="calendar_about">Pure Calendar | by @koramA</string>
     <string name="close_disguise_spotlight_tip">Nyomd hosszan az <font fgcolor="#FCCA3E"><b>Évszámot</b></font> , hogy hozzáférj az Amarokhoz.</string>
     <string name="spotlight_do_not_show_again">NE MUTASD ÚJRA</string>
     <string name="filehider_not_ava_title">Fájlrejtés nem elérhető</string>

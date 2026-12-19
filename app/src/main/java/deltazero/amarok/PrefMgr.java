@@ -35,7 +35,6 @@ import deltazero.amarok.filehider.NoneFileHider;
 import deltazero.amarok.filehider.ObfuscateFileHider;
 import deltazero.amarok.utils.SecurityUtil;
 import deltazero.amarok.utils.StealthScheduler;
-import deltazero.amarok.utils.UpdateUtil;
 
 /**
  * Thread-safe SharedPreferences manager for Amarok.
@@ -61,7 +60,6 @@ public final class PrefMgr {
     public static final String HIDE_PKG_NAMES = "hidePkgNames";
     public static final String APP_HIDER_MODE = "appHiderMode";
     public static final String FILE_HIDER_MODE = "fileHiderMode";
-    public static final String IS_ENABLE_AUTO_UPDATE = "isEnableAutoUpdate";
     public static final String ENABLE_OBFUSCATE_FILE_HEADER = "enableObfuscateFileHeader";
     public static final String ENABLE_OBFUSCATE_TEXT_FILE = "enableObfuscateTextFile";
     public static final String ENABLE_OBFUSCATE_TEXT_FILE_ENHANCED = "enableObfuscateTextFileEnhanced";
@@ -88,7 +86,6 @@ public final class PrefMgr {
     public static final String INVERT_TILE_COLOR = "invertTileColor";
     public static final String DISABLE_SECURITY_WHEN_UNHIDDEN = "disableSecurityWhenUnhidden";
     public static final String HIDE_FROM_RECENTS = "hideFromRecents";
-    public static final String UPDATE_CHANNEL = "updateChannel";
     public static final String PANIC_BUTTON_COLOR = "panicButtonColor";
     public static final String PANIC_BUTTON_Y = "panicButtonY";
     public static final String PANIC_BUTTON_LEFT_EDGE = "panicButtonLeftEdge";
@@ -303,14 +300,6 @@ public final class PrefMgr {
         mPrefs.edit().putInt(FILE_HIDER_MODE, modeCode).apply();
     }
 
-    public static boolean getEnableAutoUpdate() {
-        return mPrefs.getBoolean(IS_ENABLE_AUTO_UPDATE, true);
-    }
-
-    public static void setEnableAutoUpdate(boolean isEnable) {
-        mPrefs.edit().putBoolean(IS_ENABLE_AUTO_UPDATE, isEnable).apply();
-    }
-
     public static boolean getEnableObfuscateFileHeader() {
         return mPrefs.getBoolean(ENABLE_OBFUSCATE_FILE_HEADER, false);
     }
@@ -502,15 +491,6 @@ public final class PrefMgr {
 
     public static void setHideFromRecents(boolean hideFromRecents) {
         mPrefs.edit().putBoolean(HIDE_FROM_RECENTS, hideFromRecents).apply();
-    }
-
-    public static UpdateUtil.UpdateChannel getUpdateChannel() {
-        String value = mPrefs.getString(UPDATE_CHANNEL, UpdateUtil.UpdateChannel.RELEASE.name());
-        return UpdateUtil.UpdateChannel.fromString(value);
-    }
-
-    public static void setUpdateChannel(UpdateUtil.UpdateChannel channel) {
-        mPrefs.edit().putString(UPDATE_CHANNEL, channel.name()).apply();
     }
 
     public static int getPanicButtonColor() {

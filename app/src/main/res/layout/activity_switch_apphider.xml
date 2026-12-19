@@ -306,17 +306,6 @@
                 android:orientation="horizontal">
 
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/switch_apphider_bt_learn_more"
-                    style="@style/Widget.Material3.Button.TextButton"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:onClick="onClickLearnMoreButton"
-                    android:text="@string/learn_more"
-                    android:textColor="@color/midnight_secondary"
-                    app:icon="@drawable/ic_open"
-                    app:iconTint="@color/midnight_secondary" />
-
-                <com.google.android.material.button.MaterialButton
                     android:id="@+id/switch_apphider_bt_ok"
                     style="@style/Widget.Material3.Button"
                     android:layout_width="wrap_content"

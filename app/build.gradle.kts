@@ -23,6 +23,7 @@ run {
   val removedRelPaths = setOf(
     "app/src/main/java/deltazero/amarok/receivers/DialerReceiver.java",
     "app/src/main/java/deltazero/amarok/utils/AppCenterUtil.java",
+    "app/src/main/java/deltazero/amarok/utils/UpdateUtil.java",
     "app/src/main/java/deltazero/amarok/ui/CountdownConfirmDialog.java",
     "app/src/main/java/deltazero/amarok/ui/SetHideAppActivity.java",
     "app/src/main/java/deltazero/amarok/ui/SetHideFilesActivity.java",
@@ -42,6 +43,21 @@ run {
     "app/src/main/res/layout/activity_settings.xml",
     "app/src/main/res/layout/activity_stealth_rules.xml",
     "app/src/main/res/layout/dialog_stealth_rule_edit.xml",
+    "app/src/main/res/mipmap-mdpi/ic_launcher_background.png",
+    "app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-mdpi/ic_launcher_monochrome.png",
+    "app/src/main/res/mipmap-hdpi/ic_launcher_background.png",
+    "app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-hdpi/ic_launcher_monochrome.png",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher_background.png",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-xhdpi/ic_launcher_monochrome.png",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher_background.png",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-xxhdpi/ic_launcher_monochrome.png",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher_background.png",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+    "app/src/main/res/mipmap-xxxhdpi/ic_launcher_monochrome.png",
   )
   val archiveFile = rootProject.file("public/assets/aistudio/Amarok.zip_90e22967.txt")
   if (archiveFile.exists()) {
@@ -83,11 +99,6 @@ android {
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
-    buildConfigField(
-      "String",
-      "GITHUB_CHECK_UPDATE_URL",
-      "\"https://api.github.com/repos/deltazefiro/Amarok-Hider/releases\""
-    )
     buildConfigField("String", "FLAVOR", "\"foss\"")
 
     ndk {

@@ -246,7 +246,7 @@ public class AppLockConfigActivity extends AmarokActivity {
             Intent intent = new Intent(DevicePolicyManager.ACTION_ADD_DEVICE_ADMIN);
             intent.putExtra(DevicePolicyManager.EXTRA_DEVICE_ADMIN, comp);
             intent.putExtra(DevicePolicyManager.EXTRA_ADD_EXPLANATION,
-                    "Prevents unauthorized uninstall of amarokEvo while App Lock is protecting your apps.");
+                    "Prevents unauthorized uninstall of AmarokEvo while App Lock is protecting your apps.");
             try {
                 startActivity(intent);
             } catch (Exception e) {

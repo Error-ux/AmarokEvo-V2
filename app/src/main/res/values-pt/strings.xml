@@ -12,7 +12,6 @@
     <string name="quick_hide_notification_title">Privacidade não oculta</string>
     <string name="apphider_shizuku">Modo Shizuku (Sui)</string>
     <string name="notification_permission_request_title">Perrmissão de notificação necessária</string>
-    <string name="update_ava">Nova versão disponível</string>
     <string name="no_apphider">Por favor, selecione o modo de ocultação de apps em \'Mais configurações\'.</string>
     <string name="not_local_storage">Diretório não suportado</string>
     <string name="filter">Filtro</string>
@@ -51,7 +50,6 @@
     <string name="filehider_chmod_description">Alterar permissões de ficheiros para torná-los ilegíveis. É necessário acesso root. O procedimento é imediato.</string>
     <string name="dhizuku_permission_denied">Dhizuku: Permissão negada</string>
     <string name="misc">Outros.</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="close_disguise_spotlight_tip">Mantenha pressionado o <font fgcolor="#FCCA3E"><b>Número do Ano</b></font> para aceder o Amarok.</string>
     <string name="shizuku_service_not_running">Shizuku: Serviço não em execução.</string>
     <string name="panic_button_description">Exibir um botão flutuante usado para ocultar apps e ficheiros em caso de emergência. Ele é exibido sobre todos os outras apps. O botão só aparece no estado não oculto.</string>
@@ -64,16 +62,12 @@
     <string name="dhizuku_pre_v5">Dhizuku: Versão do Dhizuku não suportada. Por favor, atualize o Dhizuku para a versão 5 ou superior.</string>
     <string name="filename_only">Apenas nomes de ficheiro</string>
     <string name="more_settings">Mais Opções</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
-    <string name="join_developer_channel">Grupo do Telegram</string>
     <string name="current_mode">Modo Atual: %s</string>
     <string name="filehider_obfuscate_description">Ofuscar nomes de ficheiros e assinaturas de ficheiros. Não é necessário acesso root. Pode levar algum tempo para processar.</string>
-    <string name="update">Atualizar</string>
     <string name="notification">Notificação</string>
     <string name="confirm_password">Confirme a palavra-passe</string>
     <string name="obfuscate_text_file_enhanced">Ofuscar completamente ficheiros de texto - Aprimorado</string>
     <string name="invalid_action">Intent inválido recebido: %s</string>
-    <string name="check_update_on_start">Atualização automática</string>
     <string name="force_unhide_confirm_msg">Tentar restaurar tudo?
 \n
 \n<b>ATENÇÃO:</b> Esta opção pode corromper os seus ficheiros. Use-a apenas quando encontrar problemas e não puder executar a função \"desocultar\" normalmente.</string>
@@ -85,7 +79,6 @@
     <string name="unlock_required">Desbloquear necessário</string>
     <string name="biometric_auth">Autenticação biométrica</string>
     <string name="filehider_nomedia">Modo NoMedia</string>
-    <string name="check_update_on_start_description">Verifique novas versões do Amarok ao abrir a app.</string>
     <string name="invalid_path">Caminho inválido.</string>
     <string name="analytics_description">Eviar relatórios anônimos de crash aos programadores para análises.</string>
     <string name="ok">OK</string>
@@ -129,18 +122,15 @@
     <string name="filehider_obfuscate">Modo de Ofuscação</string>
     <string name="force_unhide_description">Tenta restaurar tudo. Use esta opção apenas quando encontrar problemas.</string>
     <string name="path_duplicated">Repetir pasta oculta</string>
-    <string name="no_update_ava">Está a executar a última versão.</string>
     <string name="notification_permission_request_message">O serviço QuickHide precisa de permissão de notificação para funcionar.</string>
     <string name="confirm">Confirmar</string>
     <string name="follow_system">(Seguir o sistema)</string>
     <string name="apphider_dhizuku">Modo Dhizuku</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
     <string name="password_incorrect">Palavra-passe incorreta.</string>
     <string name="language">Idioma</string>
     <string name="alert_permission_request_message">O botão flutuante precisa de permissão para abrir janelas pop-up. Por favor, encontre o Amarok no menu de configurações e conceda essa permissão.</string>
     <string name="search">Procurar</string>
     <string name="failed_to_open_doc_tree_description">Oops! O seu sistema não possui um gestor de ficheiros padrão. Por favor, mantenha pressionado o botão \"Adicionar pasta oculta\" e insira o caminho manualmente.</string>
-    <string name="participate_translation">Participe na tradução</string>
     <string name="enable_analytics">Estatísticas anônimas</string>
     <string name="force_unhide">Forçar desocultação</string>
     <string name="apphider_dhizuku_description">[Experimental] Ocultação de apps com Dhizuku. \nUma solução moderna e aprimorada para ocultar apps em dispositivos sem root. A instalação e ativação da spp Dhizuku são necessárias.</string>
@@ -149,11 +139,8 @@
     <string name="filehider_not_ava_title">Ocultação de ficheiro indisponível</string>
     <string name="usage_description">Abrir central de ajuda.</string>
     <string name="never">Nunca</string>
-    <string name="in_app_update_failed">Nova versão disponível, mas falha ao buscar. Atualize manualmente, por favor.</string>
-    <string name="participate_translation_description">Ajude-nos a traduzir o Amarok para o seu idioma.</string>
     <string name="password_mismatch_error">As palavras-passe não coincidem.</string>
     <string name="set_hide_apps">Definir Apps a ocultar</string>
-    <string name="check_update_description">Versão atual: %s</string>
     <string name="apphider_not_ava_title">Modo de ocultação de app indisponível</string>
     <string name="disguise_description">Disfarçar o Amarok como um calendário.</string>
     <string name="security">Segurança</string>
@@ -161,19 +148,15 @@
     <string name="apphider_dsm">Modo DSM</string>
     <string name="app_lock">Bloqueio de app</string>
     <string name="obfuscate_text_file_description_enhanced">Não recomendado. Uma versão aprimorada de \"Ofuscar completamente ficheiros de texto\". Utilize esta opção apenas se o método padrão se mostrar ineficaz. Diminui drasticamente a velocidade do processo de ocultação.</string>
-    <string name="check_update">Procurar por atualização</string>
     <string name="remove_hide_path">Remover pasta oculta?</string>
     <string name="obfuscate_text_file_description">Recurso experimental. Ofuscar cabeçalhos de ficheiros não tem efeito em ficheiros de texto. Ativar essa função irá ofuscar completamente ficheiros de texto. Isso irá atrasar o processo de ocultação em certa medida.</string>
     <string name="remove_hide_path_description">Remover a pasta \'%s\' da ocultação?</string>
     <string name="switch_app_hider">Mudar modo de ocultação de apps</string>
     <string name="panic_button">Botão flutuante (Boss key)</string>
-    <string name="update_description">Amarok %s (%d) está disponível para descarregar e instalar.</string>
-    <string name="calendar_about">Pure Calendar | por @koramA</string>
     <string name="display_system_apps">Exibir apps do sistema</string>
     <string name="filehider_chmod">Modo Chmod</string>
     <string name="enable_dynamic_color">Cores dinâmicas</string>
     <string name="invalid_dsm_provider">DSM: Provedor DSM inválido. Instalou e ativou o provedor DSM no seu dispositivo?</string>
-    <string name="view_github_repo">Repositório GitHub</string>
     <string name="display_root_apps">Mostrar apps relacionados a root</string>
     <string name="auto_hide">Ocultar automaticamente</string>
     <string name="auto_hide_description">Oculta automaticamente depois do ecrã desligar.</string>
@@ -190,6 +173,6 @@
     <string name="apphider_not_activated_msg">Ativar um modo de ocultação de apps para ativar esse recurso.</string>
     <string name="invert_tile_color_description">Por padrão, o bloco de configurações rápidas aparece ativado quando a sua privacidade está visível. Alterne esta opção para reverter o comportamento.</string>
     <string name="warning_system_apps">Ocultar apps do sistema pode causar o bootloop do sistema. Tenha cuidado ao ocultar apps do sistema.</string>
-    <string name="warning_root_apps">O Amarok não foi feito para ocultar apps relacionados ao root. Isso pode causar perda de acesso root. Considere usar Dr-TSNG/Hide-My-Applist.</string>
+    <string name="warning_root_apps">O Amarok não foi feito para ocultar apps relacionados ao root. Isso pode causar perda de acesso root. Considere usar Hide-My-Applist.</string>
     <string name="appearance">Aparência</string>
 </resources>

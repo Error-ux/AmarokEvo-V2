@@ -30,15 +30,8 @@
     <string name="help">Допомога</string>
     <string name="more_settings">Додаткові налаштування</string>
     <string name="root_not_ava">Не вдалося отримати root-доступ.</string>
-    <string name="check_update_on_start">Автоматичне оновлення</string>
-    <string name="check_update_on_start_description">Перевіряти наявність нових версій під час запуску.</string>
-    <string name="check_update">Перевірка наявності оновлення</string>
-    <string name="update_description">Amarok %s (%d) можна завантажити та встановити.</string>
-    <string name="update">Оновлення</string>
     <string name="never">Ніколи</string>
-    <string name="no_update_ava">Ви використовуєте останню версію.</string>
     <string name="manually_set_path">Виберіть вручну</string>
-    <string name="view_github_repo">Репозиторій GitHub</string>
     <string name="shizuku_pre_v11">Непідтримувана версія Shizuku: Pre-v11. Будь ласка, встановіть Shizuku v11 або новішу версію.</string>
     <string name="shizuku_not_working">Shizuku: Послуга недоступна. Чи встановлено Shizuku/Sui на вашому пристрої?</string>
     <string name="shizuku_hidden_api_error">Не вдалося приховати застосунок: Не вдалося отримати доступ до API IPackageManager.</string>
@@ -62,17 +55,13 @@
     <string name="obfuscate_text_file_description">Обфускація заголовків файлів не впливає на текстові файли. Увімкнення цієї функції призведе до повної обфускації текстових файлів.</string>
     <string name="obfuscate_text_file_enhanced">Повне приховування текстових файлів - Покращено</string>
     <string name="obfuscate_text_file_description_enhanced">Не рекомендується. Покращена версія «Повної обфускації текстових файлів». Використовуйте цей варіант, лише якщо стандартний метод виявиться неефективним. Істотно уповільнює процес укриття.</string>
-    <string name="join_developer_channel">Telegram група</string>
     <string name="processing">Обробка…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="alert_permission_denied">Дозвіл на відображення поверх інших застосунків заборонено.</string>
     <string name="alert_permission_request_title">Потрібен дозвіл на створення спливаючих вікон</string>
     <string name="workmode">Режим роботи</string>
     <string name="misc">Різне.</string>
     <string name="security">Безпека</string>
     <string name="panic_button">Тривожна кнопка</string>
-    <string name="in_app_update_failed">Доступна нова версія, але не вдалося завантажити. Будь ласка, оновіть вручну.</string>
     <string name="failed_to_open_doc_tree">Не вдалося відкрити засіб вибору системних файлів</string>
     <string name="search">Пошук</string>
     <string name="quick_hide">Швидко приховати</string>
@@ -92,7 +81,6 @@
     <string name="apphider_not_ava">Приховування застосунків недоступне. Перевірте \"Додаткові налаштування\" → \"Увімкнути режим приховування застосунків\".</string>
     <string name="path_duplicated">Приховати дублювання шляхів</string>
     <string name="path_duplicated_description"><u>\'%1$s\'</u>\n\nмістить\n\n<u>\'%2$s\'</u></string>
-    <string name="update_ava">Доступна нова версія</string>
     <string name="notification_permission_denied">У дозволі на сповіщення відмовлено.</string>
     <string name="debug_info_description">Відображає інформацію, яка допоможе вирішити проблеми.</string>
     <string name="folder_selector_hints">Підказки для селектора папок:
@@ -103,7 +91,6 @@
     <string name="hide_app_failed_admin_inactive">Не вдалося приховати застосунок: Провайдер DSM не активний.</string>
     <string name="manually_set_path_description">Увага: Переконайтеся, що те, що ви вибрали вручну, дійсно існує, оскільки це не перевіряється.</string>
     <string name="apphider_not_ava_title">Послуга недоступна</string>
-    <string name="check_update_description">Поточна версія: %s</string>
     <string name="apphider_root_description">Приховування застосунків з root-доступом.
 \nРекомендується, якщо на вашому пристрої є root, але відсутній фреймворк Xposed. Потрібен root-дозвіл.</string>
     <string name="obfuscate_file_header_description">Приховує підпис файлу в заголовку, щоб файл виглядав пошкодженим. Запобігає відкриванню файлу вручну за допомогою «Відкрити за допомогою», але може сповільнити процес приховування.</string>
@@ -112,7 +99,6 @@
 \n</string>
     <string name="apphider_dsm_description">Приховування застосунків за допомогою Delegated-Scopes-Manager.
 \nНе рекомендується, якщо ваш пристрій працює під управлінням Android 10 або новішої версії і не є рутованим. Може мати баги і працювати несподівано. Встановлений Icebox (або StopAPP), налаштований як власник пристрою.</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="panic_button_description">Відображає плаваючу кнопку, щоб швидко приховати програми та файли в екстреній ситуації. Ця кнопка відображається над усіма іншими програмами, коли Amarok відкрито.</string>
     <string name="failed_to_open_doc_tree_description">Ой! У вашій системі відсутній файловий менеджер за замовчуванням. Натисніть і утримуйте кнопку «Додати приховану папку» та вручну введіть шлях.</string>
     <string name="alert_permission_request_message">Плаваюча кнопка потребує дозволу на створення спливаючих вікон. Будь ласка, надайте цей дозвіл у меню налаштувань Amarok.</string>
@@ -144,8 +130,6 @@
     <string name="language">Мова</string>
     <string name="follow_system">(Слідкувати за системою)</string>
     <string name="invalid_path">Некоректний шлях.</string>
-    <string name="participate_translation">Долучитися до перекладу</string>
-    <string name="participate_translation_description">Допоможіть нам перевести Amarok на вашу мову.</string>
     <string name="enable_dynamic_color">Динамічні кольори</string>
     <string name="dynamic_color_description">Увімкнути динамічну кольорову тему.</string>
     <string name="filehider_obfuscate_description">Обфускація імен файлів і підписів файлів. Не потрібен доступ root. Обробка може зайняти деякий час.</string>
@@ -165,7 +149,6 @@
     <string name="warning">УВАГА</string>
     <string name="app_name_calendar">Календар</string>
     <string name="disguise">Маскування програми</string>
-    <string name="calendar_about">Чистий календар | від @koramA</string>
     <string name="auto_hide_delay">Затримка автоматичного приховування</string>
     <string name="auto_hide_delay_description">Кількість хвилин для затримки перед приховуванням після вимкнення екрана.</string>
     <string name="appearance">Зовнішній вигляд</string>
@@ -187,7 +170,7 @@
     <string name="apphider_not_activated_msg">Щоб увімкнути цю функцію, активуйте режим приховування програми.</string>
     <string name="invert_tile_color_description">За замовчуванням плитка швидких налаштувань відображається активованою, коли відображається ваша конфіденційність. Увімкніть цей параметр, щоб змінити поведінку.</string>
     <string name="display_root_apps">Відображати програми, пов\'язані з root-додатками</string>
-    <string name="warning_root_apps">Amarok не призначений для приховування кореневих програм. Це може призвести до втрати кореневого доступу. Натомість подумайте про використання Dr-TSNG/Hide-My-Applist.</string>
+    <string name="warning_root_apps">Amarok не призначений для приховування кореневих програм. Це може призвести до втрати кореневого доступу. Натомість подумайте про використання Hide-My-Applist.</string>
     <string name="warning_system_apps">Приховування системних програм може призвести до завантаження системи. Будьте обережні, приховуючи системні програми.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: не вдалося надати `DELEGATION_PACKAGE_ACCESS`. Будь ласка, спробуйте повторно активувати Dhizuku.</string>
     <string name="disable_only_with_xhide">Вимкнути лише програми</string>
@@ -196,13 +179,5 @@
     <string name="disable_only_with_xhide_description">Вимикайте лише програми та дозвольте XHide виключно займатися приховуванням. Це може зменшити затримку під час приховування.</string>
     <string name="hide_from_recents">Приховати від нещодавніх</string>
     <string name="hide_from_recents_description">Приховати Amarok на екрані останніх програм.</string>
-    <string name="update_channel">Оновити канал</string>
-    <string name="update_channel_release">Стабільні релізи</string>
-    <string name="update_channel_beta">Бета-попередні релізи</string>
-    <string name="update_available_title">Доступне оновлення</string>
-    <string name="update_available_message">Версія %s тепер доступна для оновлення.</string>
-    <string name="view_on_github">Переглянути на GitHub</string>
-    <string name="checking_update">Перевірка оновлень…</string>
-    <string name="update_check_failed">Не вдалося перевірити наявність оновлень</string>
     <string name="confirm_with_countdown">Підтвердити (%1$ds)</string>
 </resources>

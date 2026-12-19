@@ -34,15 +34,8 @@
     <string name="path_duplicated">Gizli klasörü yinele</string>
     <string name="no_apphider">Lütfen “Daha fazla ayar” kısmından uygulama gizleme yöntemi seçin.</string>
     <string name="root_not_ava">Kök (root) erişimi alınamadı.</string>
-    <string name="check_update_on_start_description">Uygulama başlatıldığında Amarok için güncellemeleri kontrol et.</string>
-    <string name="check_update_description">Mevcut sürüm: %s</string>
-    <string name="update_ava">Yeni sürüm mevcut</string>
-    <string name="update_description">Amarok %s (%d) indirilip kurulabilir.</string>
-    <string name="update">Güncelle</string>
     <string name="never">Hiçbir zaman</string>
-    <string name="no_update_ava">Son sürümü kullanıyorsunuz.</string>
     <string name="manually_set_path">El ile seç</string>
-    <string name="view_github_repo">GitHub repo’su</string>
     <string name="shizuku_pre_v11">Desteklenmeyen Shizuku sürümü: v11 ve öncesi. Lütfen v11 veya üzeri bir Shizuku kullanın.</string>
     <string name="shizuku_permission_denied">Shizuku: İzin reddedildi</string>
     <string name="shizuku_not_working">Shizuku: Servis kullanılamıyor. Shizuku/Sui cihazınızda kurulu mu?</string>
@@ -67,17 +60,13 @@
     <string name="obfuscate_text_file">Metin dosyalarını tamamen gizle</string>
     <string name="obfuscate_text_file_description">Deneysel özellik. Dosya başlıklarını gizlemenin metin dosyaları üzerinde hiçbir etkisi yoktur. Bu işlevi etkinleştirmek, metin dosyalarını tamamen gizleyecektir. Gizleme işlemi biraz olsun yavaşlayacaktır.</string>
     <string name="obfuscate_text_file_enhanced">Metin dosyalarını tamamen gizle - Gelişmiş</string>
-    <string name="join_developer_channel">Telegram grubu</string>
     <string name="processing">İşleniyor…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="alert_permission_denied">Diğer uygulamaların üzerinde gösterme izni reddedildi.</string>
     <string name="alert_permission_request_title">Açılır pencereler oluşturmak için izin gerekli</string>
     <string name="workmode">Çalışma yöntemi</string>
     <string name="misc">Çeşitli</string>
     <string name="security">Güvenlik</string>
     <string name="panic_button">Panik Butonu</string>
-    <string name="in_app_update_failed">Yeni sürüm mevcut ancak otomatik olarak güncellenemedi. Lütfen manuel olarak güncelleyin.</string>
     <string name="failed_to_open_doc_tree">Sistem dosya seçici açılamadı</string>
     <string name="failed_to_open_doc_tree_description">Hata! Sisteminizde varsayılan bir dosya yöneticisi yok. Lütfen \"Gizli klasör ekle\" düğmesine basılı tutun ve ardından yolu manuel olarak girin.</string>
     <string name="search">Ara</string>
@@ -99,9 +88,7 @@
 \n\t 2. Cihaz hafızasında bulunan bir dosyayı seçtiğinizden emin olun
 \n\t(Yerel dosyalara erişmek için ekranın sağından kaydırın)</string>
     <string name="not_local_storage">Desteklenmeyen dizin</string>
-    <string name="check_update_on_start">Otomatik güncelleme</string>
     <string name="path_duplicated_description"><u>\'%1$s\'</u>\n\niçerir\n\n<u>\'%2$s\'</u></string>
-    <string name="check_update">Güncellemeleri kontrol et</string>
     <string name="apphider_root_description">Root (kök) erişimi ile uygulama gizleme.
 \nCihazınızda root erişimi varsa ve Xposed Framework etkin değilse bu yöntem önerilir. Root izni gereklidir.</string>
     <string name="manually_set_path_description">Dikkat: Seçtiğiniz dizinin varlığından emin olun çünkü dizinin geçerliliği doğrulanamıyor.</string>
@@ -111,7 +98,6 @@
     <string name="panic_button_description">Acil durumlarda uygulamaları ve dosyaları gizlemek için kullanılan yüzen bir buton görüntüler. Amarok gizli değilken diğer tüm uygulamaların üzerinde gösterilir.</string>
     <string name="obfuscate_file_header_description">Dosyayı “bozulmuş” olarak göstermek için dosya başlığındaki imzayı gizler. Dosyanın “birlikte aç” ile açılmasını engellemeye yarar ancak dosya gizleme işlemini yavaşlatabilir.</string>
     <string name="obfuscate_text_file_description_enhanced">Tavsiye edilmez. “Metin dosyalarını tamamen gizle”nin geliştirilmiş halidir. Bu seçeneği yalnızca normal yöntem hiçbir işe yaramazsa kullanın. Gizleme işlemini önemli ölçüde yavaşlatır.</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="alert_permission_request_message">Yüzen butonun açılır pencereler oluşturması için izne ihtiyacı var. Lütfen ayarlar menüsünden Amarok’u bulun ve izin verin.</string>
     <string name="notification">Bildirim</string>
     <string name="notification_permission_denied">Bildirim izni reddedildi.</string>
@@ -147,11 +133,8 @@
     <string name="force_unhide_description">Tüm uygulamalar ve dosyaları kurtarmaya çalış. Bu seçeneği yalnızca problem yaşadığınızda kullanın.</string>
     <string name="follow_system">(Cihaz varsayılanı)</string>
     <string name="language">Dil</string>
-    <string name="participate_translation">Çeviriye destek ol</string>
     <string name="force_unhide">Görünür kılmaya zorla</string>
-    <string name="participate_translation_description">Amarok\'u senin diline çevirmemize yardım et.</string>
     <string name="disguise_description">Amarok\'u bir takvim uygulaması olarak göstererek sakla.</string>
-    <string name="calendar_about">Pure Calendar | @koramA tarafından yapıldı</string>
     <string name="display_system_apps">Sistem uygulamalarını göster</string>
     <string name="enable_dynamic_color">Dinamik renk</string>
     <string name="block_screenshots">Ekran resimlerini engelle</string>
@@ -196,6 +179,6 @@
     <string name="invert_tile_color">Rengi ters çevir</string>
     <string name="invert_tile_color_description">Normalde, gizlilik gözükürken hızlı ayarlar sekmesi gözükür. Davranışı tersine çevirmek için bu seçeneği etkinleştirin.</string>
     <string name="warning_system_apps">Sistem uygulamalarını gizlemek önyükleme döngüsüne (bootloop) yol açabilir. Sistem uygulamalarını gizlerken lütfen dikkatli olun.</string>
-    <string name="warning_root_apps">Amarok Kök erişimi (Root) ile alakalı uygulamaları gizlemek için tasarlanmamıştır. Root erişimi kaybına yol açabilir. \"Dr-TSNG\" ya da \"Hide-My-Applist\" kullanmayı düşünün.</string>
+    <string name="warning_root_apps">AmarokEvo Kök erişimi (Root) ile alakalı uygulamaları gizlemek için tasarlanmamıştır. Root erişimi kaybına yol açabilir. \"Hide-My-Applist\" kullanmayı düşünün.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: `DELEGATION_PACKAGE_ACCESS` erişimi verilemedi. Lütfen Dhizuku\'yu yeniden aktifleştirmeyi deneyin.</string>
 </resources>

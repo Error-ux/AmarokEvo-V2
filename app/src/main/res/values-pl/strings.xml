@@ -11,13 +11,9 @@
     <string name="show_about">Pokaż informacje</string>
     <string name="processing">Przetwarzanie…</string>
     <string name="misc">Różne</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="apphider_none">Wyłączono</string>
     <string name="more_settings">Więcej ustawień</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
-    <string name="update">Aktualizacja</string>
     <string name="notification">Powiadomienie</string>
-    <string name="check_update_on_start">Automatyczna aktualizacja</string>
     <string name="set_hide_files">Ustaw pliki do ukrycia</string>
     <string name="help">Pomoc</string>
     <string name="ok">Ok</string>
@@ -27,7 +23,6 @@
     <string name="cancel">Anuluj</string>
     <string name="usage">Strona domowa</string>
     <string name="confirm">Potwierdź</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
     <string name="language">Język</string>
     <string name="search">Szukaj</string>
     <string name="enable_analytics">Anonimowa analityka</string>
@@ -35,7 +30,6 @@
     <string name="set_hide_apps">Ustaw aplikacje do ukrycia</string>
     <string name="security">Bezpieczeństwo</string>
     <string name="apphider_dsm">Tryb DSM</string>
-    <string name="view_github_repo">Repozytorium GitHub</string>
     <string name="visible_status">Widoczne</string>
     <string name="unhide">Odkryj</string>
     <string name="hide">Ukryj</string>
@@ -49,7 +43,6 @@
 \nzawiera
 \n
 \n<u>\'%2$s\'</u></string>
-    <string name="update_ava">Dostępna aktualizacja do pobrania</string>
     <string name="manually_set_path_description">Uwaga: Upewnij się, że wybrany ręcznie plik istnieje, ponieważ wybór nie jest weryfikowany.</string>
     <string name="apphider_root_description">Ukrywanie aplikacji z dostępem do uprawnień Root. \nZalecane, jeśli urządzenie ma dostęp do uprawnień Root, ale nie ma zainstalowanego systemu Xposed. Wymagany dostęp do uprawnień Root.</string>
     <string name="apphider_dsm_description">Ukrywanie aplikacji z Delegated-Scopes-Manager. \nNie zalecane, chyba że urządzenie posiada system Android 10 lub starszy oraz nie ma dostępu do uprawnień Root. Może działać niestabilnie i niepoprawnie. Wymagana instalacja aplikacji Icebox (lub StopAPP) oraz ustawienie jako właściciela urządzenia.</string>
@@ -79,11 +72,6 @@
     <string name="path_duplicated">Zapętl ukryty katalog</string>
     <string name="no_apphider">Wybierz tryb ukrywania w zakładce \"Więcej ustawień\".</string>
     <string name="root_not_ava">Nie udało się uzyskać dostępu do uprawnień Root.</string>
-    <string name="check_update_on_start_description">Automatycznie sprawdzaj aktualizacje przy uruchomieniu aplikacji.</string>
-    <string name="check_update">Sprawdź aktualizacje</string>
-    <string name="check_update_description">Zainstalowana wersja: %s</string>
-    <string name="update_description">Wersja %s (%d) jest dostępna do pobrania i zainstalowania.</string>
-    <string name="no_update_ava">Aplikacja jest aktualna.</string>
     <string name="dsm_permission_denied">DSM: Odmówiono uprawnienia</string>
     <string name="apphider_none_description">Wyłącz ukrywanie aplikacji.</string>
     <string name="apphider_shizuku">Shizuku (Sui)</string>
@@ -105,12 +93,10 @@
     <string name="obfuscate_text_file_description">Zmiana sygnatur w nagłówkach plików nie ma wpływu na pliki tekstowe. Włączenie tej funkcji zmieni pliki tekstowe w pełni.</string>
     <string name="obfuscate_text_file_enhanced">Zmień pliki tekstowe w pełni - Wzmocnione</string>
     <string name="obfuscate_text_file_description_enhanced">Niezalecane. Wzmocniona wersja \"Zmień pliki tekstowe w pełni\". Użyj tylko, gdy domyślna metoda okaże się nieefektywna. Znacząco spowalnia proces ukrywania.</string>
-    <string name="join_developer_channel">Grupa Telegram</string>
     <string name="alert_permission_denied">Uprawnienie do wyświetlania nad innymi aplikacjami odmówione.</string>
     <string name="alert_permission_request_title">Uprawnienie do generowania wyskakujących okien wymagane</string>
     <string name="alert_permission_request_message">Pływający przycisk wymaga uprawnienia do generowania wyskakujących okien.</string>
     <string name="panic_button_description">Wyświetla pływający przycisk, aby szybko ukrywać aplikacje oraz pliki w razie nagłego wypadku. Przycisk wyświetla się nad wszysykimi aplikacjami gdy aplikacje oraz pliki są odkryte.</string>
-    <string name="in_app_update_failed">Dostępna aktualizacja, lecz pobranie nie powiodło się. Proszę, zaktualizuj ręcznie.</string>
     <string name="failed_to_open_doc_tree">Nie można otworzyć systemowego menedżera plików</string>
     <string name="failed_to_open_doc_tree_description">Ups! System nie zawiera systemowego menedżera plików. Proszę, wciśnij i przytrzymaj przycisk \"Dodaj ukryty katalog\" i wprowadź ścieżkę recznie.</string>
     <string name="notification_channel_name">Usługa szybkiego ukrywania</string>
@@ -147,8 +133,6 @@
     <string name="display_root_apps">Pokaż aplikacje z dostępem do uprawnień Root</string>
     <string name="follow_system">(Podążaj za systemowym)</string>
     <string name="invalid_path">Nieprawidłowa ścieżka.</string>
-    <string name="participate_translation">Przetłumacz</string>
-    <string name="participate_translation_description">Pomóż nam przetłumaczyć aplikację na swój język.</string>
     <string name="enable_dynamic_color">Kolor dynamiczny</string>
     <string name="dynamic_color_description">Włącz kolor dynamiczny motywu.</string>
     <string name="disguise">Ukrycie aplikacji</string>
@@ -156,7 +140,6 @@
     <string name="disguise_description">Ukryj aplikację jako kalendarz.</string>
     <string name="disable_security_when_unhidden">Wyłącz zabezpieczenia gdy pliki i aplikacje są odkryte</string>
     <string name="disable_security_when_unhidden_description">Wyłącz ukrycie oraz blokadę aplikacji gdy pliki i aplikacje są odkryte.</string>
-    <string name="calendar_about">Kalendarz | przez @koramA</string>
     <string name="close_disguise_spotlight_tip">Przytrzymaj <font fgcolor="#FCCA3E"><b>Rok</b></font> aby otworzyć aplikacje.</string>
     <string name="spotlight_do_not_show_again">Nie pokazuj ponownie</string>
     <string name="filehider_not_ava_title">Ukrywanie plików niedostępne</string>
@@ -188,15 +171,7 @@
     <string name="warning_system_apps">Ukrycie aplikacji systemowych może powodować zawieszenie się podczas ponownego uruchomienia urządzenia. Proszę uważać.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: Odmówiono uprawnienia `DELEGATION_PACKAGE_ACCESS`. Proszę, uruchom ponownie Dhizuku.</string>
     <string name="chmod_samsung_warning">Użytkownicy Samsungów zgłosili że używanie ChmodFileHider może powodować zawieszenie się podczas ponownego uruchomienia urządzenia. Przeczytaj zgloszenie #105 na GitHub\'ie, aby uzyskać więcej informacji. Użyj na własne ryzyko.</string>
-    <string name="warning_root_apps">Aplikacja nie została zaprojektowana z myślą o ukrywaniu aplikacji używających dostępu do uprawnień Root. Możesz stracić przyznane uprawnienia. W zamian użyj Dr-TSNG/Hide-My-Applist.</string>
-    <string name="update_channel">Kanał aktualizacji</string>
-    <string name="update_channel_release">Wydania stabilne</string>
-    <string name="update_channel_beta">Wydania beta</string>
-    <string name="update_available_title">Dostępna aktualizacja</string>
-    <string name="update_available_message">Aktualizacja w wersji %s jest dostępna do pobrania.</string>
-    <string name="view_on_github">Odwiedź profil GitHub</string>
-    <string name="checking_update">Sprawdzanie aktualizacji…</string>
-    <string name="update_check_failed">Nie można pobrać aktualizacji</string>
+    <string name="warning_root_apps">Aplikacja nie została zaprojektowana z myślą o ukrywaniu aplikacji używających dostępu do uprawnień Root. Możesz stracić przyznane uprawnienia. W zamian użyj Hide-My-Applist.</string>
     <string name="hide_from_recents">Ukryj z ostatnio używanych</string>
     <string name="hide_from_recents_description">Ukryj z listy ostatnio używanych aplikacji.</string>
     <string name="confirm_with_countdown">Potwierdź (%1$ds)</string>

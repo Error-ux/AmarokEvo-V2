@@ -41,18 +41,10 @@
     <string name="path_duplicated">மறைக்கப்பட்ட கோப்புறை லூப்</string>
     <string name="no_apphider">\"மேலும் அமைப்புகளில்\" பயன்பாட்டு-மறைக்கும் பயன்முறையைத் தேர்ந்தெடுக்கவும்.</string>
     <string name="root_not_ava">ரூட் அணுகலைப் பெற முடியவில்லை.</string>
-    <string name="check_update_on_start">ஆட்டோ புதுப்பிப்பு</string>
-    <string name="check_update">புதுப்பிப்புக்கு சரிபார்க்கவும்</string>
-    <string name="check_update_description">தற்போதைய பதிப்பு: %s</string>
-    <string name="update_ava">புதிய பதிப்பு கிடைக்கிறது</string>
     <string name="remove_hide_path_description">மறைக்கப்பட்ட பட்டியலிலிருந்து \'%s\' கோப்புறையை அகற்று?</string>
-    <string name="update_description">அமரோக் %s ( %d) பதிவிறக்கம் செய்து நிறுவ கிடைக்கிறது.</string>
-    <string name="update">புதுப்பிப்பு</string>
     <string name="never">ஒருபோதும்</string>
-    <string name="no_update_ava">நீங்கள் அண்மைக் கால பதிப்பை இயக்குகிறீர்கள்.</string>
     <string name="manually_set_path">கைமுறையாக தேர்ந்தெடுக்கவும்</string>
     <string name="manually_set_path_description">எச்சரிக்கை: இது சரிபார்க்கப்படாததால், நீங்கள் தேர்ந்தெடுப்பது கைமுறையாக உண்மையில் இருப்பதை உறுதிசெய்க.</string>
-    <string name="view_github_repo">அறிவிலிமையம் களஞ்சியம்</string>
     <string name="shizuku_pre_v11">ஆதரிக்கப்படாத சிசுகு பதிப்பு: V11 க்கு முன். தயவுசெய்து சிசுகு வி 11 அல்லது அதற்குப் பிறகு நிறுவவும்.</string>
     <string name="shizuku_permission_denied">சிசுகு: இசைவு மறுக்கப்பட்டது</string>
     <string name="shizuku_not_working">சிசுகு: பணி கிடைக்கவில்லை. உங்கள் சாதனத்தில் சிசுகு/சுய் நிறுவியிருக்கிறீர்களா?</string>
@@ -76,11 +68,7 @@
     <string name="obfuscate_text_file">உரை கோப்புகளை முழுமையாக தெளிவுபடுத்துங்கள்</string>
     <string name="obfuscate_text_file_enhanced">உரை கோப்புகளை முழுமையாக தெளிவுபடுத்துங்கள் - மேம்படுத்தப்பட்டது</string>
     <string name="obfuscate_text_file_description_enhanced">பரிந்துரைக்கப்படவில்லை. \"முழுமையாக ஒடுக்கப்பட்ட உரை கோப்புகள்\" இன் மேம்பட்ட பதிப்பு. நிலையான முறை பயனற்றதாக நிரூபிக்கப்பட்டால் மட்டுமே இந்த விருப்பத்தைப் பயன்படுத்தவும். மறைக்கும் செயல்முறையை கணிசமாகக் குறைக்கிறது.</string>
-    <string name="join_developer_channel">தந்தி குழு</string>
     <string name="processing">செயலாக்கம்…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="alert_permission_denied">மறுக்கப்பட்ட பிற பயன்பாடுகளைக் காண்பிக்க இசைவு.</string>
     <string name="alert_permission_request_title">பாப்-அப் சாளரங்களை உருவாக்க இசைவு தேவை</string>
     <string name="alert_permission_request_message">மிதக்கும் பொத்தானை பாப்-அப் சாளரங்களை உருவாக்க இசைவு தேவை. அமரோக்கின் கீழ் உள்ள அமைப்புகள் பட்டியலில் இந்த அனுமதியை வழங்கவும்.</string>
@@ -113,7 +101,6 @@
     <string name="password_mismatch_error">கடவுச்சொற்கள் பொருந்தவில்லை.</string>
     <string name="biometric_auth">பயோமெட்ரிக் ஏற்பு</string>
     <string name="biometric_auth_description">கிடைக்கும்போது அமரோக் அணுக சாதனத்தின் பயோமெட்ரிக் அங்கீகாரத்தைப் பயன்படுத்தவும்.</string>
-    <string name="participate_translation_description">அமரோக்கை உங்கள் மொழியில் மொழிபெயர்க்க எங்களுக்கு உதவுங்கள்.</string>
     <string name="dhizuku_permission_denied">திசுகு: இசைவு மறுக்கப்பட்டது</string>
     <string name="dhizuku_pre_v5">திசுகு: ஆதரிக்கப்படாத திசுகு பதிப்பு. பதிப்பு 5 அல்லது அதற்கு மேற்பட்டவர்களுக்கு திசுகுவை புதுப்பிக்கவும்.</string>
     <string name="dhizuku_not_init">திசுகு: பணி கிடைக்கவில்லை. நீங்கள் திசுகுவை நிறுவி செயல்படுத்தியுள்ளீர்கள் என்பதை உறுதிப்படுத்தவும்.</string>
@@ -128,13 +115,11 @@
     <string name="language">மொழி</string>
     <string name="follow_system">(முறையைப் பின்பற்றுங்கள்)</string>
     <string name="invalid_path">தவறான பாதை.</string>
-    <string name="participate_translation">மொழிபெயர்ப்பில் பங்கேற்கவும்</string>
     <string name="enable_dynamic_color">மாறும் நிறம்</string>
     <string name="dynamic_color_description">மாறும் வண்ண தீமிங் இயக்கவும்.</string>
     <string name="app_name_calendar">நாட்காட்டி</string>
     <string name="disguise">பயன்பாட்டு மாறுவேடம்</string>
     <string name="disguise_description">அமரோக் ஒரு காலண்டர் பயன்பாடாக மாறுவேடமிட்டு.</string>
-    <string name="calendar_about">தூய காலண்டர் | வழங்கியவர் @KORMA</string>
     <string name="close_disguise_spotlight_tip">அமரோக் அணுக <font fgcolor="#fcca3e"> <b> ஆண்டு எண் </b> </font> ஐ அழுத்தவும்.</string>
     <string name="spotlight_do_not_show_again">மீண்டும் காட்ட வேண்டாம்</string>
     <string name="filehider_not_ava_title">கோப்பு மறைவது கிடைக்கவில்லை</string>
@@ -166,7 +151,6 @@
     <string name="enable_x_hide_description">நிலை: %s</string>
     <string name="xposed_active">செயலில், XPOSE பநிஇ %d</string>
     <string name="setting_not_ava_when_hidden">இந்த அமைப்பு தெரிந்த பின்னரே கிடைக்கும்</string>
-    <string name="check_update_on_start_description">பயன்பாட்டைத் திறக்கும்போது புதிய அமரோக் பதிப்புகளைச் சரிபார்க்கவும்.</string>
     <string name="obfuscate_file_header">FUFUSCATE கோப்பு தலைப்புகள்</string>
     <string name="misc">தவறான.</string>
     <string name="disable_toasts">சிற்றுண்டிகளை முடக்கு</string>
@@ -176,5 +160,4 @@
     <string name="obfuscate_filename_description">கோப்பு பெயரை மனித-படிக்கக்கூடியதாக ஆக்குகிறது. அணைக்க முடியாத அடிப்படை கோப்பு-மறைக்கும் நற்பொருத்தம்.</string>
     <string name="obfuscate_file_header_description">கோப்பை சிதைக்கச் செய்ய கோப்பு தலைப்பில் கோப்பு கையொப்பத்தை தெளிவுபடுத்துகிறது. \"திறந்த\" மூலம் கோப்பை கைமுறையாக திறக்காமல் தடுக்கிறது, ஆனால் மறைக்கும் செயல்முறையை மெதுவாக்கலாம்.</string>
     <string name="obfuscate_text_file_description">கோப்பு தலைப்புகள் உரை கோப்புகளில் எந்த விளைவையும் ஏற்படுத்தாது. இந்த செயல்பாட்டை இயக்குவது உரை கோப்புகளை முழுமையாக தெளிவுபடுத்தும்.</string>
-    <string name="in_app_update_failed">புதிய பதிப்பு கிடைக்கிறது, ஆனால் பதிவிறக்கம் தோல்வியடைந்தது. கைமுறையாக புதுப்பிக்கவும்.</string>
 </resources>

@@ -11,7 +11,6 @@
     <string name="quick_hide_notification_title">Приватност није сакривена</string>
     <string name="apphider_shizuku">Shizuku (Sui) режим</string>
     <string name="notification_permission_request_title">Потребна је дозвола за обавештења</string>
-    <string name="update_ava">Доступна нова верзија</string>
     <string name="no_apphider">Изаберите режим сакривања апликација у „Више подешавања“.</string>
     <string name="not_local_storage">Неподржани фолдер</string>
     <string name="filter">Филтер</string>
@@ -47,7 +46,6 @@
     <string name="app_lock_description">Захтевајтe лозинку за приступ Amarok-у.</string>
     <string name="dhizuku_permission_denied">Dhizuku: Дозвола одбијена</string>
     <string name="misc">Разно</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
     <string name="close_disguise_spotlight_tip">Притисните и задржите <font fgcolor="#FCCA3E"><b>број године</b></font> да бисте приступили Amarok-у.</string>
     <string name="shizuku_service_not_running">Shizuku: Услуга не ради.</string>
     <string name="panic_button_description">Приказује плутајуће дугме за брзо сакривање апликација и фајлова у хитним случајевима. Ово дугме се појављује изнад свих других апликација када је Amarok нескривен.</string>
@@ -60,15 +58,11 @@
     <string name="dhizuku_pre_v5">Dhizuku: Неподржана верзија Dhizuku-а. Ажурирајте Dhizuku на верзију 5 или новију.</string>
     <string name="filename_only">Само имена фајлова</string>
     <string name="more_settings">Више подешавања</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
-    <string name="join_developer_channel">Telegram група</string>
     <string name="current_mode">Тренутни режим: %s</string>
-    <string name="update">Ажурирање</string>
     <string name="notification">Обавештење</string>
     <string name="confirm_password">Потврдите лозинку</string>
     <string name="obfuscate_text_file_enhanced">Потпуно замагли текстуалне фајлове - Побољшано</string>
     <string name="invalid_action">Примљена неважећа намера: %s</string>
-    <string name="check_update_on_start">Аутоматско ажурирање</string>
     <string name="force_unhide_confirm_msg">Покушајте да вратите све\?
 \n
 \n<b>УПОЗОРЕЊЕ: </b>Ова опција може оштетити ваше фајлове. Користите је само када наиђете на проблеме и не можете нормално да извршите функцију „Откриј“.</string>
@@ -79,7 +73,6 @@
     <string name="help">Помоћ</string>
     <string name="unlock_required">Потребно је откључавање</string>
     <string name="biometric_auth">Биометријска аутентификација</string>
-    <string name="check_update_on_start_description">Проверавање да ли постоје нове верзије Amarok-а при отварању апликације.</string>
     <string name="invalid_path">Неважећа путања.</string>
     <string name="analytics_description">Шаљите анонимне извештаје о отказивању програмерима на анализу.</string>
     <string name="ok">ОК</string>
@@ -115,18 +108,15 @@
     <string name="not_local_storage_description">Уверите се да је то локални фајл, а не виртуелни.</string>
     <string name="force_unhide_description">Покушајте да вратите све. Користите ову опцију само када наиђете на проблеме.</string>
     <string name="path_duplicated">Дуплирај скривени фолдер</string>
-    <string name="no_update_ava">Користите најновију верзију.</string>
     <string name="notification_permission_request_message">Услузи брзог сакривања је потребна дозвола за обавештења да би радила.</string>
     <string name="confirm">Потврди</string>
     <string name="follow_system">(Прати систем)</string>
     <string name="apphider_dhizuku">Dhizuku режим</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
     <string name="password_incorrect">Нетачна лозинка.</string>
     <string name="language">Језик</string>
     <string name="alert_permission_request_message">Плутајућем дугмету је потребна дозвола за покретање искачућих прозора. Дајте ову дозволу у менију подешавања за Amarok.</string>
     <string name="search">Претрага</string>
     <string name="failed_to_open_doc_tree_description">Упс! Вашем систему недостаје подразумевани менаџер фајлова. Дуго притисните дугме „Додај скривени фолдер“ и ручно унесите путању.</string>
-    <string name="participate_translation">Учествуј у превођењу</string>
     <string name="enable_analytics">Анонимна аналитика</string>
     <string name="force_unhide">Присилно откриј</string>
     <string name="apphider_dhizuku_description">[Експериментално] Сакривање апликација помоћу Dhizuku-а. \nМодерно и побољшано решење за сакривање апликација на уређајима без root-а. Потребна је инсталација и активација апликације Dhizuku.</string>
@@ -134,11 +124,8 @@
     <string name="password_length_error">Лозинка мора бити између 3 и 15 знакова.</string>
     <string name="usage_description">Отворите центар за помоћ.</string>
     <string name="never">Никада</string>
-    <string name="in_app_update_failed">Нова верзија је доступна, али преузимање није успело. Ажурирајте ручно.</string>
-    <string name="participate_translation_description">Помозите нам да преведемо Amarok на Ваш језик.</string>
     <string name="password_mismatch_error">Лозинке се не подударају.</string>
     <string name="set_hide_apps">Подеси скривене апликације</string>
-    <string name="check_update_description">Тренутна верзија: %s</string>
     <string name="apphider_not_ava_title">Сакривање апликација неактивно</string>
     <string name="disguise_description">Прерушите Amarok као апликацију календара.</string>
     <string name="security">Безбедност</string>
@@ -146,18 +133,14 @@
     <string name="apphider_dsm">DSM режим</string>
     <string name="app_lock">Закључавање апликације</string>
     <string name="obfuscate_text_file_description_enhanced">Није препоручено. Побољшана верзија опције „Потпуно замагли текстуалне фајлове“. Користите ову опцију само ако се стандардни метод покаже неефикасним. Драматично успорава процес сакривања.</string>
-    <string name="check_update">Провери ажурирање</string>
     <string name="remove_hide_path">Уклонити скривени фолдер\?</string>
     <string name="obfuscate_text_file_description">Замагљивање заглавља фајлова нема ефекта на текстуалне фајлове. Омогућавање ове функције ће у потпуности сакрити текстуалне фајлове.</string>
     <string name="remove_hide_path_description">Уклонити фолдер „%s“ са листе скривеног?</string>
     <string name="switch_app_hider">Промени режим сакривања апликација</string>
     <string name="panic_button">Паник дугме</string>
-    <string name="update_description">Amarok %s (%d) је доступан за преузимање и инсталирање.</string>
-    <string name="calendar_about">Pure Calendar | од @koramA</string>
     <string name="display_system_apps">Прикажи системске апликације</string>
     <string name="enable_dynamic_color">Динамичка боја</string>
     <string name="invalid_dsm_provider">DSM: Неважећи DSM пружалац. Да ли сте инсталирали и активирали DSM пружаоца на свом уређају\?</string>
-    <string name="view_github_repo">GitHub репозиторијум</string>
     <string name="filehider_nomedia_description">Једноставно додаје .nomedia у фолдере. Није потребан root приступ.</string>
     <string name="filehider_none_description">Онемогућите сакривање фајлова.</string>
     <string name="filehider_chmod_description">Промените дозволе за фајлове да бисте их учинили нечитљивим. Потребан root приступ. Процедура је моментална.</string>
@@ -196,7 +179,7 @@
     <string name="invert_tile_color_description">Подразумевано, плочица за брза подешавања се појављује активирана када је ваша приватност видљива. Укључите/искључите ову опцију да бисте преокренули понашање.</string>
     <string name="display_root_apps">Прикажи апликације повезане с root приступом</string>
     <string name="warning_system_apps">Сакривање системских апликација може довести до покретања система. Будите пажљиви када сакривате системске апликације.</string>
-    <string name="warning_root_apps">Amarok није дизајниран за сакривање апликација повезаних с root приступом. То може узроковати губитак root приступа. Уместо тога, размислите о коришћењу Dr-TSNG/Hide-My-Applist.</string>
+    <string name="warning_root_apps">Amarok није дизајниран за сакривање апликација повезаних с root приступом. То може узроковати губитак root приступа. Уместо тога, размислите о коришћењу Hide-My-Applist.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: Додељивање „DELEGATION_PACKAGE_ACCESS“ није успело. Покушајте поново да активирате Dhizuku.</string>
     <string name="disable_security_when_unhidden">Онемогући безбедност када је откривено</string>
     <string name="disable_security_when_unhidden_description">Онемогућите прикривање и закључавање апликације када није сакривено.</string>

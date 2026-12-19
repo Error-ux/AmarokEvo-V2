@@ -28,7 +28,6 @@
     <string name="usage_description">Открыть справочный центр.</string>
     <string name="more_settings">Дополнительно</string>
     <string name="shizuku_service_not_running">Shizuku: Служба не запущена.</string>
-    <string name="view_github_repo">Репозиторий GitHub</string>
     <string name="never">Никогда</string>
     <string name="manually_set_path">Выбрать вручную</string>
     <string name="apphider_shizuku_description">Скрытие с помощью Shizuku (или Sui).
@@ -53,14 +52,6 @@
     <string name="help">Помощь</string>
     <string name="no_apphider">Выберите режим скрытия приложений в настройках.</string>
     <string name="root_not_ava">Не удалось получить root-доступ.</string>
-    <string name="check_update_on_start">Автоматическое обновление</string>
-    <string name="check_update_on_start_description">Проверять наличие новых версий Amarok при открытии приложения.</string>
-    <string name="check_update">Проверить наличие обновлений</string>
-    <string name="check_update_description">Текущая версия: %s</string>
-    <string name="update_ava">Доступна новая версия</string>
-    <string name="update_description">Amarok %s (%d) доступен для скачивания и установки.</string>
-    <string name="update">Обновить</string>
-    <string name="no_update_ava">Вы используете последнюю версию.</string>
     <string name="manually_set_path_description">Внимание: Убедитесь, что то, что вы выбираете вручную, действительно существует, так как это не проверяется.</string>
     <string name="shizuku_pre_v11">Неподдерживаемая версия Shizuku: Pre-v11. Пожалуйста, установите Shizuku v11 или более позднюю версию.</string>
     <string name="shizuku_hidden_api_error">Не удалось скрыть приложение: Не удалось получить доступ к IPackageManager API.</string>
@@ -81,7 +72,6 @@
     <string name="filename_and_header">Имя файла + Заголовок</string>
     <string name="obfuscate_text_file">Полная обфускация текстовых файлов</string>
     <string name="obfuscate_text_file_enhanced">Полная обфускация текстовых файлов - Расширенная</string>
-    <string name="join_developer_channel">Группа в Telegram</string>
     <string name="processing">Обработка…</string>
     <string name="search">Поиск</string>
     <string name="alert_permission_request_message">Плавающей кнопке требуется разрешение на создание всплывающих окон. Пожалуйста, дайте это разрешение в меню настроек Amarok.</string>
@@ -98,7 +88,6 @@
     <string name="misc">Разное.</string>
     <string name="security">Безопасность</string>
     <string name="panic_button">Кнопка паники</string>
-    <string name="in_app_update_failed">Доступна новая версия, но загрузка не удалась. Пожалуйста, обновите вручную.</string>
     <string name="failed_to_open_doc_tree">Не удалось открыть системный файл-пикер</string>
     <string name="failed_to_open_doc_tree_description">Упс! В вашей системе отсутствует файловый менеджер по умолчанию. Пожалуйста, нажмите кнопку \"Добавить скрытую папку\" и введите путь вручную.</string>
     <string name="notification_channel_name">Служба быстрого скрытия</string>
@@ -116,9 +105,6 @@
     <string name="set_password">Установить пароль</string>
     <string name="show_about">Показать о</string>
     <string name="option_unava_when_hidden">Настройки доступны только после отключения скрытия.</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html#common-errors</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/hideapp.html</string>
     <string name="force_unhide">Принудительно убрать скрытие</string>
     <string name="performing_force_unhide">Производится принудительное удаление скрытия. Сядьте поудобнее.</string>
     <string name="filter">Фильтр</string>
@@ -129,12 +115,9 @@
     <string name="follow_system">(Следовать системе)</string>
     <string name="dhizuku_pre_v5">Dhizuku: Неподдерживаемая версия Dhizuku. Пожалуйста, обновите Dhizuku до версии 5 или выше.</string>
     <string name="dhizuku_permission_denied">Dhizuku: Доступ запрещен</string>
-    <string name="participate_translation_description">Помогите нам перевести Amarok на ваш язык.</string>
-    <string name="participate_translation">Поучаствовать в переводе</string>
     <string name="chmod_samsung_warning"><b><font fgcolor="#ff0000">Некоторые пользователи Samsung сообщали, что использование скрытия файлов при помощи режима Chmod приводит к сбоям в загрузке их устройств.</font> Посмотрите задачу (issue) #105 для более детальной информации. Используйте на свой страх и риск.</b></string>
     <string name="warning">ВНИМАНИЕ</string>
     <string name="disguise_description">Замаскируйте Amarok под приложение-календарь.</string>
-    <string name="calendar_about">Чистый Календарь | от @koramA</string>
     <string name="disguise">Маскировка приложения</string>
     <string name="enable_dynamic_color">Динамический цвет</string>
     <string name="dynamic_color_description">Включить динамическую цветовую тему.</string>
@@ -191,7 +174,7 @@
     <string name="apphider_not_activated_title">Приложение скрывает неактивность</string>
     <string name="apphider_not_activated_msg">Активируйте режим скрытия приложений, чтобы включить эту функцию.</string>
     <string name="display_root_apps">Отображать программы, связанные с root-приложениями</string>
-    <string name="warning_root_apps">Amarok не предназначен для скрытия приложений связанных с корневым доступом root. Это может привести к потере корневого доступа root. Рассмотрите возможность использования Dr-TSNG/Hide-My-Applist.</string>
+    <string name="warning_root_apps">Amarok не предназначен для скрытия приложений связанных с корневым доступом root. Это может привести к потере корневого доступа root. Рассмотрите возможность использования Hide-My-Applist.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: Не удалось предоставить `DELEGATION_PACKAGE_ACCESS`. Попробуйте повторно активировать Dhizuku.</string>
     <string name="warning_system_apps">Скрытие системных приложений может привести к циклической загрузке системы. Будьте осторожны при скрытии системных приложений.</string>
     <string name="disable_security_when_unhidden">Отключить защиту, когда не скрыто</string>

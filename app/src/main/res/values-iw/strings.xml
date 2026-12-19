@@ -40,18 +40,9 @@
     <string name="not_local_storage_description">נא לוודא שהקובץ מקומי ולא וירטואלי.</string>
     <string name="invalid_dsm_provider">DSM: ספק DSM לא תקף. האם התקנת והפעלת את ספק הDSM על מכשירך?</string>
     <string name="root_not_ava">לא יכל לקבל גישת שורש.</string>
-    <string name="check_update_description">גרסה נוכחית:%s</string>
     <string name="shizuku_service_not_running">Shizuku: השירות לא פעיל.</string>
     <string name="path_duplicated_description"><u>\'%1$s\'</u>\n\nמכילה את\n\n<u>\'%2$s\'</u></string>
-    <string name="check_update_on_start">עדכון אוטומטי</string>
-    <string name="check_update_on_start_description">בדיקה אם יש גרסאות amarok חדשות כשפותחים את האפליקציה.</string>
-    <string name="check_update">בדיקה אם יש עדכונים</string>
-    <string name="update_ava">גרסה חדשה זמינה</string>
-    <string name="update_description">Amarok %s (%d) זמין להורדה והתקנה.</string>
-    <string name="update">עדכון</string>
     <string name="never">לעולם לא</string>
-    <string name="no_update_ava">אתם מריצים את הגרסה האחרונה.</string>
-    <string name="view_github_repo">מאגר הGitHub</string>
     <string name="shizuku_pre_v11">גרסת Shizuku לא נתמכת: לפני-v11. נא להתקין Shizuku v11 או מאוחרת יותר.</string>
     <string name="shizuku_permission_denied">Shizuku: הרשאה נדחתה</string>
     <string name="shizuku_not_working">Shizuku: שירות לא זמין. האם התקנת Shizuku/sui על מכשירך?</string>
@@ -74,11 +65,7 @@
     <string name="filename_and_header">שם קובץ + כותרת</string>
     <string name="obfuscate_text_file">בלבול קבצי טקסט מלא</string>
     <string name="obfuscate_text_file_description">בלבול כותרות לא משפיע על קבצי טקסט. הפעלת האפשרות הזאת תבלבל קבצי טקסט באופן מלא.</string>
-    <string name="join_developer_channel">קבוצת טלגרם</string>
     <string name="processing">מעבד…</string>
-    <string name="doc_url">https://deltazefiro.github.io/Amarok-doc/en-US/</string>
-    <string name="common_error_doc_url">https://deltazefiro.github.io/Amarok-doc/he-IL/hideapp.html#common-errors</string>
-    <string name="hideapp_doc_url">https://deltazefiro.github.io/Amarok-doc/he-IL/hideapp.html</string>
     <string name="alert_permission_denied">ההרשאה להציג מעל יישומים אחרים נדחתה.</string>
     <string name="alert_permission_request_title">ההרשאה לפתוח חלונות קופצים נדרשת</string>
     <string name="misc">שונות.</string>
@@ -89,7 +76,6 @@
     <string name="search">חיפוש</string>
     <string name="notification_channel_name">שירות הסתרה מהירה</string>
     <string name="quick_hide">הסתרה מהירה</string>
-    <string name="in_app_update_failed">גרסה חדשה זמינה, אבל ההורדה נכשלה. נא לעדכן באופן ידני.</string>
     <string name="notification">התראה</string>
     <string name="quick_hide_notification_description">הצגת התראה מתמדת כדי להודיע למשתמש כשלא מוסתר.</string>
     <string name="notification_permission_request_message">שירות ההסתרה המהירה צריך הרשאת התראות כדי לתפקד.</string>
@@ -132,7 +118,6 @@
     <string name="filter">מסנן</string>
     <string name="display_system_apps">הצגת יישומי מערכת</string>
     <string name="language">שפה</string>
-    <string name="calendar_about">Pure Calendar | מאת @koramA</string>
     <string name="spotlight_do_not_show_again">לא להציג שוב</string>
     <string name="welcome_title">ברוכים הבאים</string>
     <string name="warning">אזהרה</string>
@@ -169,7 +154,6 @@
     <string name="welcome_msg">Amarok הוא כלי חופשי להסתרת קבצים &amp;ויישומים פרטיים.\n\nנא לשים לב שAmarok הוא לא תוכנת הצפנה, אלא כלי להסתיר דברים. אנחנו ממש לא ממליצים על שימוש בAmarok כדי להגן על קבצים ויישומים מסווגים.\n\n<u>אזהרות: Amarok מסופק ללא כל אחריות או תנאי. המשתמש אחראי לכל נזק או השלכה שעלולים לעלות מהשימוש בAmarok.</u></string>
     <string name="warning_system_apps">הסתרת יישומי מערכת עשויה לגרום ללולאת הדלקת מערכת. בבקשה תהיו זהירים בהסתרת שיישומי מערכת.</string>
     <string name="apphider_dhizuku_description">[ניסיוני] הסתרת יישומים באמצעות Dhizuku.\nפתרון מודרני ומשופר להסתרת יישומים על מכשירים לא משורשים. התקנה והפעלה של היישום Dhizuku דרושות.</string>
-    <string name="participate_translation_description">עזרו לנו לתרגם את Amarok לשפתכם.</string>
     <string name="block_screenshots">חסימת צילומי מסך</string>
     <string name="invert_tile_color">היפוך צבע האריח</string>
     <string name="xposed_desc">אפשר לAmarok להסתיר יישומים מתפריטי מערכת.</string>
@@ -178,8 +162,7 @@
     <string name="filehider_nomedia_description">פשוט להוסיף .nomedia לתיקיות. אין צורך בגישת שורש.</string>
     <string name="x_hide_description">שימוש בXposed כדי לשפר את הסתרת היישומים. יישומים מוסתרים לא יוצגו יותר בהגדרות או יישומים אחרים. Xposed API ≥ 93 דרוש.</string>
     <string name="disable_toasts_description">לא להראות הודעות קופצות בזמן פעולות הסתרה או ביטול הסתרה.</string>
-    <string name="participate_translation">לקיחת חלק בתרגום</string>
-    <string name="warning_root_apps">Amarok לא מעוצב להסתרת יישומים קשורי־שורש. הוא עלול לגרום לאובדן גישת שורש. מומלץ לשקול שימוש בDr-TSNG/Hide-My-Applist במקום זאת.</string>
+    <string name="warning_root_apps">Amarok לא מעוצב להסתרת יישומים קשורי־שורש. הוא עלול לגרום לאובדן גישת שורש. מומלץ לשקול שימוש בHide-My-Applist במקום זאת.</string>
     <string name="dhizuku_failed_to_set_delegated_scopes">Dhizuku: נכשל בהענקת `DELEGATION_PACKAGE_ACCESS` (האצלת גישה לחבילות). נא נסו להפעיל את Dhizuku.</string>
     <string name="disable_security_when_unhidden_description">השבתת הסוואה ונעילת אפליקציה כשלא מוסתר.</string>
     <string name="disable_security_when_unhidden">השבתת אבטחה כשלא מוסתר</string>

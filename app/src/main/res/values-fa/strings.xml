@@ -43,7 +43,6 @@
     <string name="path_duplicated_description"><u>\'%1$s\'</u>\n\nحاوی\n\n<u>\'%2$s\'</u></string>
     <string name="no_apphider">لطفاً حالت مخفی‌سازی برنامه را در \"تنظیمات بیشتر\" انتخاب کنید.</string>
     <string name="root_not_ava">عدم دسترسی به روت، امکان‌پذیر نیست.</string>
-    <string name="check_update_on_start">به‌روزرسانی خودکار</string>
     <string name="apphider_shizuku_description">مخفی کردن برنامه با Shizuku (یا Sui).\nتوصیه می‌شود اگر دستگاه شما Android 11+ دارد یا فریم‌ورک Xposed را دارد. نصب و فعال بودن Shizuku یا Sui لازم است.\n</string>
     <string name="apphider_dsm">حالت DSM</string>
     <string name="learn_more">آموزش تنظیمات</string>
